@@ -1,0 +1,56 @@
+Fizika;
+
+Bilet 10;
+
+12. Qaz molekulalarının sürətə görə paylanması (Maksvell paylanması)
+2. Mexaniki iş, güc və onların vahidləri
+31. Əyilmə deformasiyası və gərginlik-deformasiya diaqramının süxurlar üçün tətbiqi
+36. Yeraltı maye axınlarında Bernulli tənliyi
+10. İdeal qazın daxili enerjisi. Sərbəstlik dərəcəsi.
+
+Cavab;
+
+
+12. Qaz molekullarının sürətə görə paylanması (Maksvell paylanması)
+
+Maksvell paylanması: Qaz daxilindəki molekulların hamısı eyni sürətlə hərəkət etmir. Bəziləri çox yavaş, bəziləri çox sürətli, böyük əksəriyyəti isə orta (ən ehtimallı) sürətlə hərəkət edir.
+(Məsələn: Bir ölkədəki insanların boy uzunluğu paylanması kimidir - çox qısa və çox uca adamlar azdır, insanların çoxu isə orta boydadır. Yaxud imtahanda tələbələrin əksəriyyəti orta qiymətlər alır).
+
+Xarakterik sürətlər:
+1. Ən ehtimallı sürət (ve): Qaz molekullarının əksəriyyətinin malik olduğu sürətdir.
+2. Orta kvadratik sürət (v_kv): Kinetik enerjinin hesablanmasında istifadə olunan sürətdir.
+Temperatur artdıqca molekulların sürətləri artır və paylanma qrafiki daha yüksək sürətlərə doğru sağa sürüşür.
+
+2. Mexaniki iş, güc və onların vahidləri
+
+İş (A = F * s): Qüvvə tətbiq edərək cismin yerini dəyişməkdir. Vahidi: Coul (C). 
+(Məsələn: Yerdəki ağır qutunu qaldırıb rəfə qoyanda qüvvə tətbiq edirsən və qutunun yerini dəyişirsən deyə iş görürsən; sönmüş avtomobili itələyib hərəkətə gətirəndə iş görürsən. Amma ağır bir divarı nə qədər itələsən də tərpənmirsə, iş sıfıra bərabərdir).
+
+Güc (N = A / t): İşin nə qədər tez (hansı sürətlə) görüldüyünü göstərir. Vahidi: Vatt (Vt). 
+(Məsələn: İki fərqli traktor eyni tarlanı şumlayır, amma bunu daha tez edən traktor daha güclüdür; pilləkənləri qaça-qaça çıxan insan, yavaş-yavaş çıxan insandan daha çox güc sərf edir).
+
+31. Uzununa və sürtünmə deformasiyalarının süxurlarda yaranması
+
+Uzununa (normal) deformasiya: Cismin uzunluq boyunca sıxılması və ya dartılmasıdır. Nisbi uzanma: epsilon = Delta_l / l_0.
+(Məsələn: Tektonik plitələrin sıxması nəticəsində süxur qatının qısalması və qalınlaşması; rifting zonalarda yer qabığının dartılaraq uzanması).
+
+Sürüşmə (sürtünmə) deformasiyası: Cismin paralel təbəqələrinin bir-birinə nəzərən bucaq altında sürüşməsidir.
+(Məsələn: Kitabın üst qapağını irəli itələdikdə vərəqlərin bir-birinə nəzərən sürüşməsi).
+
+Süxurlarda yaranma: Plitələrin toqquşma sərhədlərində güclü sıxılma və uzununa deformasiya gedir. Transform yarıq sərhədlərində (məsələn, San-Andreas yarığında) isə yalnız sürüşmə deformasiyası üstünlük təşkil edir. Süxurlarda yığılan sürüşmə deformasiyası limiti keçəndə qırılma (zəlzələ) baş verir.
+
+36. Maye axınlarında Bernulli tənliyi və yeraltı maye axınının analizində tətbiqi
+
+Bernulli tənliyi: Viskoz (sürtünməli) mayelər axarkən boru divarları ilə sürtünmə hesabına təzyiq itkiləri (head loss) baş verir: P1/rho + v1^2/2 + g*h1 = P2/rho + v2^2/2 + g*h2 + h_loss.
+
+Quyularda axın analizi:
+Quyudan neft yuxarı çıxarkən quyunun dibindən quyu ağzına qədər təzyiq tədricən azalır. Bu təzyiq azalması (itkisi) Bernulli tənliyi vasitəsilə hesablanır. Əgər quyu dibindəki təzyiq kifayət qədər yüksəkdirsə, neft heç bir nasos olmadan öz-özünə yer səthinə çıxır (fontan üsulu). Bu tənlik həmçinin quyunun hasilat qabiliyyətini təyin etməyə imkan verir.
+
+10. İdeal qazın daxili enerjisi. Sərbəstlik dərəcəsi
+
+Daxili enerji (U = (i/2) * (m/M) * R * T): İdeal qaz molekullarının xaotik istilik hərəkətinin kinetik enerjilərinin cəmidir. İdeal qazın daxili enerjisi yalnız onun temperaturundan asılıdır (qaz qızdıqca enerjisi artır).
+(Məsələn: Qaz balonunu qızdırdıqda daxilindəki molekulların hərəkəti sürətlənir və daxili enerjisi artır. Qaz izotermik genişləndikdə isə temperatur sabit qaldığı üçün daxili enerjisi dəyişmir).
+
+Sərbəstlik dərəcəsi (i): Molekulun fəzada neçə fərqli istiqamətdə (tərzdə) sərbəst hərəkət edə biləcəyini göstərən ədəddir.
+(Məsələn: Helium kimi biratomlu qazlar yalnız fəzada irəliləyə bilir (i=3); Oksigen kimi ikiatomlu qazlar həm irəliləyir, həm də fırlanır (i=5); Su buxarı kimi çoxatomlu qazlar üçün i=6 olur).
+

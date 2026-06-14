@@ -1,0 +1,63 @@
+Fizika;
+
+Bilet 25;
+
+30. Bernulli düsturundan çıxan geoloji nəticələr
+32. Yeraltı suların və neft-qaz laylarında maye axınının kəsilməzliyi
+19. Cazibə qüvvəsi və Kepler qanunlarının geofizikada tətbiqi
+15. Doymuş və doymamış buxarlar. Qaynama prosesinin geoloji tətbiqləri
+23. Əyrixətli hərəkətdə sürət və təcilin geofizikada tətbiqi
+
+Cavab;
+
+
+30. Bernulli düsturundan çıxan geoloji nəticələr
+
+Bernulli tənliyi (P + 1/2 * rho * v^2 + rho * g * h = const): Axan mayenin sürəti (v) artdıqca, onun daxili statik təzyiqi (P) azalır (Venturi effekti).
+
+Geoloji nəticələri:
+1. Yeraltı su axınları: Süxur çatlarında və dar keçidlərdə suyun axın sürəti kəskin artır, buna görə də həmin hissədə təzyiq düşür. Bu təzyiq düşməsi süxur hissəciklərinin yuyulmasına və karst mağaralarının yaranmasına şərait yaradır.
+2. Neft quyularında: Neft laydan quyunun daxilinə keçərkən dar süzgəclərdən keçir. Sürət artdığı üçün təzyiq düşür və neftin tərkibindəki qaz baloncuqları ayrılmağa (köpüklənməyə) başlayır.
+
+32. Yeraltı suların və neft-qaz laylarında maye axınının kəsilməzliyi
+
+Axının kəsilməzliyi: Sıxılmayan maye üçün axan kanalın en kəsik sahəsi (S) ilə sürətin (v) hasili sabitdir: S1 * v1 = S2 * v2 = const.
+
+Darcy qanunu (v = - (k / mu) * (dP/dx)): Məsaməli mühitdə maye axınını ifadə edir. Burada 'k' süxurun nüfuzluğu (permeability), 'mu' mayenin özlülüyü, 'dP/dx' isə təzyiq gradientidir.
+
+Neft-qaz laylarında: Neft və qaz lay daxilində çoxsaylı mikroskopik məsamələrdən keçərək quyuya doğru axır. Süxurun nüfuzluğu (k) nə qədər böyük olarsa, mayenin kəsilməz axın sürəti də bir o qədər yüksək olar. Lay sularının yeraltı hərəkəti də tamamilə kəsilməzlik və Darcy qanunları ilə modelləşdirilir.
+
+19. Cazibə qüvvəsi və Kepler qanunlarının geofizikada tətbiqi
+
+Ümumdünya cazibə qanunu (F = G * m1 * m2 / r^2): Kainatdakı bütün cisimlər bir-birini kütlələrinin hasili ilə düz, aralarındakı məsafənin kvadratı ilə tərs mütənasib olan qüvvə ilə cəzb edir.
+(Məsələn: Yerin bizi yer səthində saxlaması və havaya uçmağa qoymaması; Ayın Yerin ətrafında fırlanması; dənizlərdə qabarma və çəkilmə hadisələri).
+
+Kepler qanunları: Planetlərin Günəş ətrafında elliptik orbitlər üzrə necə hərəkət etdiyini göstərən 3 fundamental qanundur.
+
+Geofizikada tətbiqi:
+Qravimetrik kəşfiyyat: Yer səthində sərbəstdüşmə təcilinin (g) qiyməti yerin daxilindəki süxurların sıxlığından asılı olaraq dəyişir. Əgər yerdə sıxlığı böyük olan filiz yataqları varsa, cazibə qüvvəsi normadan çox olur (müsbət anomaliya). Əgər yeraltında duz günbəzləri və ya boşluqlar varsa, sıxlıq az olduğu üçün g-nin qiyməti az olur (mənfi anomaliya). Qravimetr cihazı ilə bu kiçik fərqləri ölçərək yataqların yeri təyin olunur.
+
+15. Doymuş və doymamış buxarlar. Qaynama
+
+Doymamış buxar: Hələ maksimum həddinə çatmamış, temperaturu dəyişmədən əlavə maye buxarlandıra bilən buxardır.
+(Məsələn: Açıq stəkanda qalan suyun buxarlanması. Hava doymamış buxarla dolu olduqda buxarlanma davam edir).
+
+Doymuş buxar: Öz mayesi ilə dinamik tarazlıqda olan buxardır. Yəni vahid zamanda mayedən çıxan molekulların sayı ilə mayeyə qayıdan (kondensasiya olan) molekulların sayı bərabərdir.
+(Məsələn: Ağzı bağlı qabda suyun səviyyəsi dəyişmir, çünki buxarlanma və kondensasiya eyni sürətlə gedir).
+
+Qaynama: Buxarlanma prosesinin yalnız mayenin səthindən deyil, həm də onun bütün daxilindən (qabarcıqlar şəklində) getməsidir. Maye o zaman qaynayır ki, onun daxilindəki doymuş buxarın təzyiqi çöldəki xarici təzyiqə bərabər olsun (P_doymuş >= P_xarici).
+(Məsələn: Dəniz səviyyəsində su 100°C-də qaynayır. Amma dağ başında təzyiq az olduğu üçün su daha aşağı temperaturda (məsələn, 90°C-də) qaynamağa başlayır).
+
+23. Əyrixətli hərəkət. Tangensial və normal təcil. Geofiziki məna
+
+Əyrixətli hərəkət: Trayektoriyası əyri xətdən ibarət olan hərəkətdir. Sürət daim trayektoriyaya toxunan istiqamətdə yönəlir.
+(Məsələn: Saat əqrəbinin uc nöqtəsinin hərəkəti; avtomobilin döngəni dönməsi).
+
+Tangensial təcil (a_tau): Sürətin modulunun (qiymətinin) zaman keçdikcə necə dəyişdiyini göstərir. Trayektoriyaya toxunan yönəlir.
+(Məsələn: Avtomobil döngəni dönərkən qazı basıb sürəti 40 km/s-dən 60 km/s-ə çatdırırsa, tangensial təcil yaranır).
+
+Normal təcil (a_n = v^2 / R): Sürətin istiqamətinin zaman keçdikcə dəyişməsini göstərir. Həmişə trayektoriyanın mərkəzinə yönəlir (mərkəzəyönəlmə təcili).
+(Məsələn: Avtomobil sabit 50 km/s sürətlə döngəni dönəndə sürətin qiyməti dəyişməsə də, istiqaməti dəyişdiyi üçün mərkəzəyönəlmə təcili yaranır).
+
+Geofiziki məna: Seysmik dalğalar yerin altında müxtəlif sıxlıqlı qatlardan keçərkən əyilir (refraksiya edir) və trayektoriyaları əyrixətli olur. Dalğanın yayılma istiqamətinin lay sərhədlərində dəyişməsini hesablamaq üçün normal təcil prinsiplərindən istifadə olunur.
+

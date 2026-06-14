@@ -1,0 +1,63 @@
+Fizika;
+
+Bilet 22;
+
+1. Maddi nöqtənin düzxətli bərabərsürətli hərəkəti və geofiziki müşahidələrdə tətbiqi
+17. Səs və ultrasəs dalğalarının geofiziki tədqiqatlarda tətbiqi
+25. Elastiklik və sürtünmə qüvvələrinin geoloji proseslərdə rolu
+26. Lay axınlarında impulsun saxlanma qanunu
+11. Molekulyar kinetik nəzəriyyənin əsas tənliyi və qaz layları
+
+Cavab;
+
+
+1. Mexaniki hərəkət. Maddi nöqtə, yol və yerdəyişmə
+
+Mexaniki hərəkət: Zaman keçdikcə bir cismin digər cisimlərə nəzərən yerini (vəziyyətini) dəyişməsidir. 
+(Məsələn: Yolla gedən avtomobilin yol kənarındakı ağaclara və ya binalara nəzərən yerini dəyişməsi; göydə uçan təyyarənin buludlara nəzərən hərəkəti).
+
+Maddi nöqtə: Verilmiş hərəkət şəraitində ölçüləri nəzərə alınmayan, lakin kütləsi olan cisimdir. 
+(Məsələn: Yerin Günəş ətrafında hərəkətini öyrənərkən Yer maddi nöqtə qəbul edilir, çünki aralarındakı məsafə Yerin öz ölçüsündən dəfələrlə böyükdür; Bakıdan Gəncəyə gedən qatar maddi nöqtədir).
+
+Yol (L): Cismin hərəkəti zamanı cızdığı xəttin (trayektoriyanın) uzunluğudur. Skalyar kəmiyyətdir (istiqaməti yoxdur, mənfi ola bilməz).
+(Məsələn: Evdən çıxıb mağazaya gedərkən keçdiyin bütün döngələrin və küçələrin cəmi uzunluğu, məsələn, 400 metr; avtomobilin odometri tərəfindən ölçülən məsafə).
+
+Yerdəyişmə (s): Cismin başlanğıc vəziyyəti ilə son vəziyyətini birləşdirən istiqamətlənmiş düz xətt parçasıdır. Vektorial kəmiyyətdir.
+(Məsələn: Evdən mağazaya gedəndə evlə mağaza arasındakı ən qısa düz məsafə - quş uçuşu məsafəsi, məsələn, 250 metr; xəritədə iki şəhər arasında çəkilmiş düz ox).
+
+17. Səs və ultrasəs dalğalarının geofiziki tədqiqatlarda tətbiqi
+
+Səs və ultrasəs dalğaları: Maddədə yayılan mexaniki dalğalardır. İnsanın eşidə biləcəyi səs 16 Hz - 20 kHz arasındadır. 20 kHz-dən yüksək tezlikli rəqslər isə ultrasəs adlanır.
+(Məsələn: Tibbdə daxili orqanları yoxlamaq üçün istifadə olunan UZİ cihazı; yarasaların ultrasəs buraxaraq maneələri təyin etməsi).
+
+Geofiziki tədqiqatlarda (Quyu geofizikasında) tətbiqi:
+Quyu daxilinə akustik karotaj zondu endirilir və süxurlara ultrasəs göndərilir. Səsin süxurlardan keçib qəbulediciyə qayıtma müddəti ölçülür. Səs dalğası boşluqlardan (su, neft və ya qazla dolu məsamələrdən) keçəndə sürəti azalır, bərk mineral matrisdən keçəndə isə sürəti artır. Bu sürət fərqi vasitəsilə süxurun məsaməliliyi (porozluğu) və layın tərkibi dəqiqliklə müəyyən edilir.
+
+25. Elastiklik və sürtünmə qüvvələri
+
+Elastiklik qüvvəsi (F = -k * x): Deformasiya zamanı yaranan və cismi öz əvvəlki vəziyyətinə qaytarmağa çalışan qüvvədir.
+(Məsələn: Yayı dartdıqda yayda yaranan və onu sıxmağa çalışan qüvvə; süxur sıxıldıqda yaranan elastiklik qüvvəsi).
+
+Sürtünmə qüvvəsi (F_s = mu * N): Cismin digər cismin səthi üzrə hərəkəti zamanı yaranan və hərəkətin əksinə yönələn qüvvədir.
+(Məsələn: Yolda gedən maşın təkərlərinin sürtünməsi; buz üzərində sürtünmənin az olması).
+
+Geoloji proseslərdə rolu: Tektonik yarıqlar boyunca süxur blokları sürtünmə qüvvəsi hesabına hərəkətsiz qalaraq gərginlik toplayır. Blokların topladığı elastiklik qüvvəsi sürtünmə qüvvəsini aşdıqda anidən sürüşmə baş verir. Bu an yığılmış böyük elastik potensial enerji seysmik dalğalar şəklində boşalır (zəlzələ baş verir).
+
+26. İdeal maye axınına impulsun saxlanma qanununun tətbiqi
+
+İdeal maye: Daxili sürtünməsi (özlülüyü) olmayan və sıxılmayan xəyali maye modelidir.
+
+Axının kəsilməzliyi (S1 * v1 = S2 * v2): Maye axan borunun en kəsik sahəsi (S) kiçildikdə, mayenin axın sürəti (v) mütənasib olaraq artır.
+(Məsələn: Bağ şlanqının ucunu barmaqla sıxıb sahəni azaltdıqda suyun daha sürətlə və uzağa fışqırması).
+
+İmpulsun saxlanması axında: Maye dar keçidlərdən sürətlə keçərkən onun hissəciklərinin impulsu artır. İmpulsun dəyişməsi laylarda təzyiq fərqlərinin yaranmasına səbəb olur. Neft və su məsaməli süxurların daxilindəki mikro-kanallardan keçərkən kəsilməzlik tənliyinə uyğun olaraq sürətlərini dəyişirlər.
+
+11. Molekulyar kinetik nəzəriyyənin əsasları və əsas müddəaları
+
+Molekulyar kinetik nəzəriyyənin (MKN) 3 əsas müddəası:
+1. Bütün maddələr atom və molekullardan təşkil olunmuşdur və aralarında boşluqlar var. (Məsələn: Suyu spirtlə qarışdıranda ümumi həcm kiçilir, çünki su molekulları spirt molekulları arasındakı boşluqlara girir).
+2. Bu zərrəciklər daim, nizamsız və xaotik istilik hərəkətindədir. (Məsələn: Otağın bir küncünə vurulan ətirin iyinin bütün otağa yayılması - diffuziya hadisəsi; suya tökülən mürəkkəbin öz-özünə yayılması).
+3. Zərrəciklər arasında eyni zamanda həm cazibə, həm də itələmə qüvvələri mövcuddur. (Məsələn: Polad teli dartıb qırmaq çətindir (cazibə), polad kubu sıxıb həcmini kiçiltmək də çətindir (itələmə)).
+
+MKN-nin əsas tənliyi (P = 1/3 * rho * v^2 = 2/3 * n * Ek): Qazın təzyiqinin onun molekullarının konsentrasiyasından (n) və bir molekulun orta hərəkət kinetik enerjisindən (Ek) necə asılı olduğunu göstərir. Təzyiq molekulların qabın divarlarına çırpılması nəticəsində yaranır.
+

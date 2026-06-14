@@ -1,0 +1,58 @@
+Fizika;
+
+Bilet 20;
+
+15. Doymuş və doymamış buxarlar. Qaynama prosesinin geoloji tətbiqləri
+3. İmpuls və enerjinin saxlanma qanunlarının geofizikada tətbiqləri
+17. Səs və ultrasəs dalğalarının geofiziki tədqiqatlarda tətbiqi
+14. Termodinamikanın II qanununun geologiyada tətbiqi
+32. Yeraltı suların və neft-qaz laylarında maye axınının kəsilməzliyi
+
+Cavab;
+
+
+15. Doymuş və doymamış buxarlar. Qaynama
+
+Doymamış buxar: Hələ maksimum həddinə çatmamış, temperaturu dəyişmədən əlavə maye buxarlandıra bilən buxardır.
+(Məsələn: Açıq stəkanda qalan suyun buxarlanması. Hava doymamış buxarla dolu olduqda buxarlanma davam edir).
+
+Doymuş buxar: Öz mayesi ilə dinamik tarazlıqda olan buxardır. Yəni vahid zamanda mayedən çıxan molekulların sayı ilə mayeyə qayıdan (kondensasiya olan) molekulların sayı bərabərdir.
+(Məsələn: Ağzı bağlı qabda suyun səviyyəsi dəyişmir, çünki buxarlanma və kondensasiya eyni sürətlə gedir).
+
+Qaynama: Buxarlanma prosesinin yalnız mayenin səthindən deyil, həm də onun bütün daxilindən (qabarcıqlar şəklində) getməsidir. Maye o zaman qaynayır ki, onun daxilindəki doymuş buxarın təzyiqi çöldəki xarici təzyiqə bərabər olsun (P_doymuş >= P_xarici).
+(Məsələn: Dəniz səviyyəsində su 100°C-də qaynayır. Amma dağ başında təzyiq az olduğu üçün su daha aşağı temperaturda (məsələn, 90°C-də) qaynamağa başlayır).
+
+3. İmpuls və enerjinin saxlanma qanunları
+
+İmpuls (p = m * v): Cismin kütləsi ilə sürətinin hasilinə bərabər olan vektorial kəmiyyətdir (hərəkət miqdarı).
+(Məsələn: Sürətlə gələn yüngül tennis topunu tutmaq asandır, amma eyni sürətlə gələn ağır daşı tutmaq çox çətindir, çünki daşın impulsu daha böyükdür).
+
+İmpulsun saxlanması qanunu: Sistemə kənar qüvvə təsir etmirsə, sistemin toqquşmadan əvvəlki tam impulsu toqquşmadan sonrakı tam impulsuna bərabər olur.
+(Məsələn: İki bilyard şarının toqquşub müxtəlif sürətlərlə dağılması; tüfəngdən atəş açarkən güllənin irəli uçması və tüfəngin geriyə təpməsi).
+
+Enerjinin saxlanması qanunu: Enerji yoxdan yaranmır və itmir, sadəcə bir formadan başqasına keçir.
+(Məsələn: Avtomobil tormoz verəndə onun kinetik (hərəkət) enerjisi sürtünmə hesabına təkərlərin və əyləcin istilik enerjisinə çevrilir; hündürlükdən tökülən suyun potensial enerjisi su elektrik stansiyasında elektrik enerjisinə çevrilir).
+
+17. Səs və ultrasəs dalğalarının geofiziki tədqiqatlarda tətbiqi
+
+Səs və ultrasəs dalğaları: Maddədə yayılan mexaniki dalğalardır. İnsanın eşidə biləcəyi səs 16 Hz - 20 kHz arasındadır. 20 kHz-dən yüksək tezlikli rəqslər isə ultrasəs adlanır.
+(Məsələn: Tibbdə daxili orqanları yoxlamaq üçün istifadə olunan UZİ cihazı; yarasaların ultrasəs buraxaraq maneələri təyin etməsi).
+
+Geofiziki tədqiqatlarda (Quyu geofizikasında) tətbiqi:
+Quyu daxilinə akustik karotaj zondu endirilir və süxurlara ultrasəs göndərilir. Səsin süxurlardan keçib qəbulediciyə qayıtma müddəti ölçülür. Səs dalğası boşluqlardan (su, neft və ya qazla dolu məsamələrdən) keçəndə sürəti azalır, bərk mineral matrisdən keçəndə isə sürəti artır. Bu sürət fərqi vasitəsilə süxurun məsaməliliyi (porozluğu) və layın tərkibi dəqiqliklə müəyyən edilir.
+
+14. Termodinamikanın II qanunu və geologiyada tətbiqi
+
+Termodinamikanın II qanunu: İstilik öz-özünə soyuq cisimdən isti cismə keçə bilməz. Hər hansı qapalı sistemdə xaotiklik (entropiya) daim artmağa meyllidir.
+(Məsələn: Stolun üstünə qoyulmuş isti çay öz-özünə soyuyur və istiliyini otağa verir, amma otağın istiliyini alıb öz-özünə yenidən qıza bilməz; otaqda buraxılan ətir molekulları otağa dağılır, amma heç vaxt öz-özünə yenidən şüşənin içinə yığılmır).
+
+Geologiyada tətbiqi: Yer qabığında baş verən tektonik hərəkətlər, zəlzələlər və vulkan püskürmələri geri dönməyən proseslərdir. Bu proseslər zamanı böyük mexaniki enerji istiliyə və seysmik dalğalara çevrilərək ətrafa yayılır və Yerin ümumi entropiyasını artırır. Maqmanın soyuyub kristallaşaraq müxtəlif minerallar əmələ gətirməsi də bu qanunla izah olunur.
+
+32. Yeraltı suların və neft-qaz laylarında maye axınının kəsilməzliyi
+
+Axının kəsilməzliyi: Sıxılmayan maye üçün axan kanalın en kəsik sahəsi (S) ilə sürətin (v) hasili sabitdir: S1 * v1 = S2 * v2 = const.
+
+Darcy qanunu (v = - (k / mu) * (dP/dx)): Məsaməli mühitdə maye axınını ifadə edir. Burada 'k' süxurun nüfuzluğu (permeability), 'mu' mayenin özlülüyü, 'dP/dx' isə təzyiq gradientidir.
+
+Neft-qaz laylarında: Neft və qaz lay daxilində çoxsaylı mikroskopik məsamələrdən keçərək quyuya doğru axır. Süxurun nüfuzluğu (k) nə qədər böyük olarsa, mayenin kəsilməz axın sürəti də bir o qədər yüksək olar. Lay sularının yeraltı hərəkəti də tamamilə kəsilməzlik və Darcy qanunları ilə modelləşdirilir.
+

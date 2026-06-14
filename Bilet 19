@@ -1,0 +1,60 @@
+Fizika;
+
+Bilet 19;
+
+13. Termodinamikanın I qanununun geoloji proseslərdə tətbiqi
+31. Uzununa və sürüşmə deformasiyalarının süxurlarda yaranması
+20. Nyutonun II qanunu. Kütlə və qüvvənin geofiziki izahı
+36. Yeraltı maye axınlarında Bernulli tənliyi
+29. Konservativ və qeyri-konservativ qüvvələrin geoloji proseslərdə rolu
+
+Cavab;
+
+
+13. Termodinamikanın I qanunu
+
+Termodinamikanın I qanunu (Q = Delta U + A): Sistemə verilən istilik miqdarı (Q) onun daxili enerjisinin dəyişməsinə (Delta U) və sistemin xarici qüvvələrə qarşı gördüyü işə (A) sərf olunur. Bu qanun enerjinin saxlanması qanununun istilik proseslərinə tətbiqidir.
+(Məsələn: Qazanın daxilindəki qazı qızdıranda qaz həm qızır (temperatutu artır, yəni daxili enerjisi Delta U artır), həm də genişlənərək qazanın qapağını yuxarı itələyir (iş görür, A)).
+
+Xüsusi proseslər:
+1. İzotermik (T = const): Delta U = 0 olur, yəni Q = A (verilən bütün istilik işə gedir).
+2. İzoxorik (V = const): A = 0 olur, yəni Q = Delta U (verilən bütün istilik daxili enerjinin artmasına gedir).
+3. Adiabatik (Q = 0): Delta U = -A (qaz kənardan istilik almadan iş görürsə, öz daxili enerjisini sərf edir və soyuyur).
+
+31. Uzununa və sürtünmə deformasiyalarının süxurlarda yaranması
+
+Uzununa (normal) deformasiya: Cismin uzunluq boyunca sıxılması və ya dartılmasıdır. Nisbi uzanma: epsilon = Delta_l / l_0.
+(Məsələn: Tektonik plitələrin sıxması nəticəsində süxur qatının qısalması və qalınlaşması; rifting zonalarda yer qabığının dartılaraq uzanması).
+
+Sürüşmə (sürtünmə) deformasiyası: Cismin paralel təbəqələrinin bir-birinə nəzərən bucaq altında sürüşməsidir.
+(Məsələn: Kitabın üst qapağını irəli itələdikdə vərəqlərin bir-birinə nəzərən sürüşməsi).
+
+Süxurlarda yaranma: Plitələrin toqquşma sərhədlərində güclü sıxılma və uzununa deformasiya gedir. Transform yarıq sərhədlərində (məsələn, San-Andreas yarığında) isə yalnız sürüşmə deformasiyası üstünlük təşkil edir. Süxurlarda yığılan sürüşmə deformasiyası limiti keçəndə qırılma (zəlzələ) baş verir.
+
+20. Nyutonun II və III qanunları. Geofiziki izah
+
+Nyutonun II qanunu (F = m * a): Cismə təsir edən qüvvə onun kütləsi ilə aldığı təcilin hasilinə bərabərdir.
+(Məsələn: Yüngül topu eyni qüvvə ilə vurduqda o sürətlə (böyük təcillə) uçur, ağır daş isə çox yavaş təcil alır; boş yük maşını dolu maşına nisbətən daha tez sürətlənir).
+
+Nyutonun III qanunu (F12 = -F21): Təsir əks təsirə bərabərdir. Cisimlər bir-birinə modulca bərabər, istiqamətcə əks qüvvə ilə təsir edir.
+(Məsələn: Divarı itələdikdə divarın da bizi eyni qüvvə ilə geriyə itələməsi; buzun üstündə dayanan adam yoldaşını itələyəndə özünün də geriyə sürüşməsi).
+
+Geofiziki izah: Seysmik kəşfiyyat zamanı "vibrator" maşınları yer səthinə böyük bir lövhə vasitəsilə qüvvə (təsir) tətbiq edir. Nyutonun üçüncü qanununa görə, yer də maşına əks-təsir göstərir və bu qarşılıqlı təsirdən yaranan elastik seysmik dalğalar yerin dərinliklərinə doğru yayılır.
+
+36. Maye axınlarında Bernulli tənliyi və yeraltı maye axınının analizində tətbiqi
+
+Bernulli tənliyi: Viskoz (sürtünməli) mayelər axarkən boru divarları ilə sürtünmə hesabına təzyiq itkiləri (head loss) baş verir: P1/rho + v1^2/2 + g*h1 = P2/rho + v2^2/2 + g*h2 + h_loss.
+
+Quyularda axın analizi:
+Quyudan neft yuxarı çıxarkən quyunun dibindən quyu ağzına qədər təzyiq tədricən azalır. Bu təzyiq azalması (itkisi) Bernulli tənliyi vasitəsilə hesablanır. Əgər quyu dibindəki təzyiq kifayət qədər yüksəkdirsə, neft heç bir nasos olmadan öz-özünə yer səthinə çıxır (fontan üsulu). Bu tənlik həmçinin quyunun hasilat qabiliyyətini təyin etməyə imkan verir.
+
+29. Konservativ və qeyri-konservativ qüvvələr
+
+Konservativ (mühafizəkar) qüvvələr: Gördüyü iş hərəkət trayektoriyasından asılı olmayan, yalnız başlanğıc və son nöqtələrlə müəyyən olunan qüvvələrdir. Qapalı yolda gördüyü tam iş sıfırdır.
+(Məsələn: Cazibə qüvvəsi, elastiklik qüvvəsi. Bir cismi yerdən qaldırıb yenidən yerə qoysaq, cazibə qüvvəsinin gördüyü cəmi iş sıfırdır).
+
+Qeyri-konservativ qüvvələr: Gördüyü iş trayektoriyanın uzunluğundan asılı olan qüvvələrdir. Qapalı yolda gördüyü iş sıfırdan fərqlidir.
+(Məsələn: Sürtünmə qüvvəsi, havanın müqavimət qüvvəsi. Bir qutunu masa üzərində dairəvi cızaraq sürüyüb əvvəlki yerinə gətirsək də, sürtünmə iş görür və bu iş istilik enerjisinə çevrilir).
+
+Geoloji proseslərdə: Cazibə qüvvəsi (konservativ) tektonik plitələrin hərəkətində və çökmə süxurların yığılmasında əsas rol oynayır. Süxurlar arasındakı sürtünmə (qeyri-konservativ) isə seysmik dalğa enerjisini udaraq onun sönməsinə səbəb olur.
+

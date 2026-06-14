@@ -1,0 +1,56 @@
+Fizika;
+
+Bilet 7;
+
+9. İdeal qaz modeli və geoloji mühitdə qaz qanunları
+5. Mexaniki enerji. Potensial və kinetik enerjinin geoloji proseslərdə rolu
+25. Elastiklik və sürtünmə qüvvələrinin geoloji proseslərdə rolu
+37. Enerjinin saxlanma qanununun geoloji proseslərdə tətbiqi
+2. Geoloji mühitdə mexaniki iş, güc və onların vahidləri
+
+Cavab;
+
+
+9. İdeal qaz hal tənliyi. Klapeyron və Mendeleyev-Klapeyron tənliyi
+
+İdeal qaz: Molekulları arasında qarşılıqlı təsir qüvvələri olmayan, toqquşmaları mütləq elastiki olan və molekullarının şəxsi həcmi nəzərə alınmayan qaz modelidir.
+(Məsələn: Normal temperatur və təzyiqdə ətrafımızdakı hava ideal qaz qanunlarına çox yaxın davranır).
+
+Mendeleyev-Klapeyron tənliyi (PV = (m/M) * RT): Qazın təzyiqi (P), həcmi (V), kütləsi (m) və mütləq temperaturu (T) arasındakı funksional əlaqəni ifadə edən əsas tənlikdir.
+(Məsələn: Avtomobil təkərindəki qaz qızdıqda (T artdıqda) təkərin təzyiqi (P) də artır; qaz balonunu sıxıb həcmini azaltdıqda daxili təzyiq artır).
+
+Klapeyron tənliyi (PV / T = const): Sabit qaz kütləsi üçün təzyiq ilə həcmin hasilinin mütləq temperatura nisbətinin həmişə sabit qaldığını bildirir.
+
+5. Mexaniki enerji. Potensial və kinetik enerji
+
+Kinetik enerji (Ek = m * v^2 / 2): Cismin hərəkəti sayəsində malik olduğu enerjidir. Sürət və kütlə artdıqca kinetik enerji də artır.
+(Məsələn: Uçan güllənin və ya böyük sürətlə gedən qatarın kinetik enerjisi çox böyükdür və qarşısına çıxan maneəni dağıda bilir; axan çay suyunun kinetik enerjisi).
+
+Potensial enerji (Ep = m * g * h): Cisimlərin qarşılıqlı vəziyyətindən (məsələn, yer səthindən olan hündürlüyündən) asılı olan enerjidir.
+(Məsələn: Damda dayanan kərpicin yerə nəzərən potensial enerjisi var, çünki düşəndə iş görə bilər; dartılmış yayın və ya ox atmaq üçün gərilmiş yayın potensial enerjisi var).
+
+25. Elastiklik və sürtünmə qüvvələri
+
+Elastiklik qüvvəsi (F = -k * x): Deformasiya zamanı yaranan və cismi öz əvvəlki vəziyyətinə qaytarmağa çalışan qüvvədir.
+(Məsələn: Yayı dartdıqda yayda yaranan və onu sıxmağa çalışan qüvvə; süxur sıxıldıqda yaranan elastiklik qüvvəsi).
+
+Sürtünmə qüvvəsi (F_s = mu * N): Cismin digər cismin səthi üzrə hərəkəti zamanı yaranan və hərəkətin əksinə yönələn qüvvədir.
+(Məsələn: Yolda gedən maşın təkərlərinin sürtünməsi; buz üzərində sürtünmənin az olması).
+
+Geoloji proseslərdə rolu: Tektonik yarıqlar boyunca süxur blokları sürtünmə qüvvəsi hesabına hərəkətsiz qalaraq gərginlik toplayır. Blokların topladığı elastiklik qüvvəsi sürtünmə qüvvəsini aşdıqda anidən sürüşmə baş verir. Bu an yığılmış böyük elastik potensial enerji seysmik dalğalar şəklində boşalır (zəlzələ baş verir).
+
+37. Enerji saxlanma qanununun geoloji proseslərdə tətbiqi
+
+Enerjinin saxlanması Yer daxilində: Yer daxilində yaranan istilik enerjisi (radioaktiv parçalanma və qalıq istilik hesabına) konveksiya cərəyanları yaradaraq plitələrin hərəkət kinetik enerjisinə çevrilir.
+(Məsələn: Yerin mantiyasındakı isti maddələrin yuxarı qalxması və soyuq maddələrin aşağı enməsi ilə plitələrin sürüşməsi).
+
+Zəlzələlərdə tətbiqi: Tektonik plitələrin hərəkəti nəticəsində süxurlar sıxılır və mexaniki kinetik enerji elastik potensial enerjiyə çevrilir. Süxur gərginliyə dözməyib qırıldıqda bu yığılmış potensial enerji seysmik dalğaların kinetik enerjisinə və sürtünmə istiliyinə çevrilərək yayılır. Enerji yox olmur, sadəcə formasını dəyişir.
+
+2. Mexaniki iş, güc və onların vahidləri
+
+İş (A = F * s): Qüvvə tətbiq edərək cismin yerini dəyişməkdir. Vahidi: Coul (C). 
+(Məsələn: Yerdəki ağır qutunu qaldırıb rəfə qoyanda qüvvə tətbiq edirsən və qutunun yerini dəyişirsən deyə iş görürsən; sönmüş avtomobili itələyib hərəkətə gətirəndə iş görürsən. Amma ağır bir divarı nə qədər itələsən də tərpənmirsə, iş sıfıra bərabərdir).
+
+Güc (N = A / t): İşin nə qədər tez (hansı sürətlə) görüldüyünü göstərir. Vahidi: Vatt (Vt). 
+(Məsələn: İki fərqli traktor eyni tarlanı şumlayır, amma bunu daha tez edən traktor daha güclüdür; pilləkənləri qaça-qaça çıxan insan, yavaş-yavaş çıxan insandan daha çox güc sərf edir).
+

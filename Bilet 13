@@ -1,0 +1,60 @@
+Fizika;
+
+Bilet 13;
+
+20. Nyutonun II qanunu. Kütlə və qüvvənin geofiziki izahı
+6. Harmonik rəqsin sürəti, təcili, impulsu və enerjisi
+10. İdeal qazın istilik tutumu və qaz yataqları
+27. İzotermik prosesdə görülən iş və lay şəraiti
+28. Bərabərdəyişən hərəkət və seysmik dalğalarda təcil anlayışı
+
+Cavab;
+
+
+20. Nyutonun II və III qanunları. Geofiziki izah
+
+Nyutonun II qanunu (F = m * a): Cismə təsir edən qüvvə onun kütləsi ilə aldığı təcilin hasilinə bərabərdir.
+(Məsələn: Yüngül topu eyni qüvvə ilə vurduqda o sürətlə (böyük təcillə) uçur, ağır daş isə çox yavaş təcil alır; boş yük maşını dolu maşına nisbətən daha tez sürətlənir).
+
+Nyutonun III qanunu (F12 = -F21): Təsir əks təsirə bərabərdir. Cisimlər bir-birinə modulca bərabər, istiqamətcə əks qüvvə ilə təsir edir.
+(Məsələn: Divarı itələdikdə divarın da bizi eyni qüvvə ilə geriyə itələməsi; buzun üstündə dayanan adam yoldaşını itələyəndə özünün də geriyə sürüşməsi).
+
+Geofiziki izah: Seysmik kəşfiyyat zamanı "vibrator" maşınları yer səthinə böyük bir lövhə vasitəsilə qüvvə (təsir) tətbiq edir. Nyutonun üçüncü qanununa görə, yer də maşına əks-təsir göstərir və bu qarşılıqlı təsirdən yaranan elastik seysmik dalğalar yerin dərinliklərinə doğru yayılır.
+
+6. Harmonik rəqslər. Koordinat, sürət və təcil
+
+Harmonik rəqslər: Cismin koordinatının zamana görə sinus və ya kosinus qanunu ilə dəyişdiyi hərəkətdir: x(t) = A * cos(omega * t).
+(Məsələn: Divar saatının rəqqasının sağa-sola getməsi; gitara siminin titrəməsi; yaydan asılmış yükün yuxarı-aşağı rəqsi).
+
+Koordinat (x): Cismin tarazlıq vəziyyətindən (orta nöqtədən) uzaqlıq məsafəsidir.
+(Məsələn: Yellənçəyin tam ortadan hansı məsafəyə qədər uzaqlaşdığını ölçmək).
+
+Sürət (v): Koordinatın zamana görə birinci törəməsidir. Rəqs edən cismin hərəkət sürətini göstərir.
+(Məsələn: Yellənçək tam orta (tarazlıq) nöqtədən keçəndə sürəti ən maksimum olur, ən kənar nöqtələrdə isə sıfıra bərabərdir).
+
+Təcil (a): Sürətin zamana görə törəməsidir və cismin sürətinin nə qədər tez dəyişdiyini göstərir. Təcil həmişə tarazlıq nöqtəsinə doğru yönəlir.
+(Məsələn: Yellənçək ən kənar nöqtəyə çatanda dayanır və geriyə doğru ən böyük təcillə hərəkətə başlayır).
+
+10. İdeal qazın istilik tutumu və qaz yataqları
+
+İdeal qazın istilik tutumu: Qazın temperaturunu 1 Kelvin qaldırmaq üçün lazım olan istilik miqdarıdır. Sabit təzyiqdəki istilik tutumu (Cp) sabit həcmdəki istilik tutumundan (Cv) universial qaz sabiti (R) qədər böyükdür (Mayer düsturu: Cp - Cv = R).
+(Məsələn: Qazı sabit təzyiqli qabda (məsələn, hərəkətli porşenli) qızdırdıqda o həm genişlənir, həm də temperaturu artır, buna görə də ona daha çox istilik vermək lazımdır (Cp > Cv)).
+
+Qaz yataqlarında rolu: Laydan qaz hasil edildikcə və ya laylara qaz vurulduqda (kompressorla sıxıldıqda) temperatur dəyişmələri baş verir. İstilik tutumu bu temperatur dəyişmələrinin sürətini və dərəcəsini müəyyən edir. Bu parametrlər quyu ağzı avadanlıqların və boru kəmərlərinin termal hesablamalarında geniş istifadə olunur.
+
+27. İzotermik prosesdə görülən iş və lay şəraiti
+
+İzotermik proses: Temperaturun sabit qaldığı termodinamik prosesdir (T = const, PV = const).
+(Məsələn: Dərin neft laylarında temperatur ətraf süxurların böyük istilik tutumu hesabına sabit qalır. Buradakı qazın sıxılması və genişlənməsi izotermikdir).
+
+Görülən iş (A = nu * R * T * ln(V2/V1)): Genişlənən qazın xarici qüvvələrə qarşı gördüyü işdir. Temperatur sabit olduğu üçün qazın daxili enerjisi dəyişmir (Delta U = 0) və sistemə verilən bütün istilik işə çevrilir (Q = A).
+
+Lay şəraiti: Yataqdan neft çıxarıldıqca lay temperaturu sabit qalır, lakin laydakı təbii qaz genişlənərək nefti quyuya doğru itələyir. Qazın bu genişlənmə zamanı gördüyü faydalı iş izotermik düsturlarla hesablanır.
+
+28. Bərabərdəyişən hərəkət və seysmik dalğalarda təcil anlayışı
+
+Bərabərdəyişən hərəkət: Təcil (sürətin dəyişmə yeyinliyi) sabit qaldığı hərəkətdir (a = const).
+(Məsələn: Hündürlükdən buraxılan daşın yerin cazibəsi hesabına aşağıya doğru getdikcə sürətlənməsi - sərbəstdüşmə hərəkəti; maşının sabit təcillə sürətini artırması).
+
+Seysmik dalğalarda təcil: Zəlzələ zamanı yaranan seysmik dalğalar yer səthinə çatdıqda torpaq hissəciklərini bərabərdəyişən (rəqsi) hərəkət etdirir. Torpağın maksimum rəqs təcili (PGA - Peak Ground Acceleration) zəlzələnin gücünü göstərir. Binaların seysmik davamlılığı hesablana kən bu təcil əsas götürülür. Seysmometrlər məhz bu təcili ölçürlər.
+

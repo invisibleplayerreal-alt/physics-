@@ -1,0 +1,59 @@
+Fizika;
+
+Bilet 3;
+
+1. Mexaniki hərəkətin təsnifatı. Nisbi hərəkət. Hesabat sistemi
+5. Mexaniki enerji. Potensial və kinetik enerji
+7. Arximed qanunununun geologiya və geofizika mühəndisliyində tətbiqini
+33. Yeraltı laylarda təzyiqin paylanmasinin neft və qaz yataqlarinin formalaşmasinda rolu
+16. İstilik tarazlığı.Temperatur anlayışı
+
+Cavab;
+
+
+1. Mexaniki hərəkətin təsnifatı. Nisbi hərəkət. Hesabat sistemi
+
+Mexaniki hərəkətin təsnifatı: Trayektoriyasına görə düzxətli və əyrixətli hərəkət, sürətin dəyişməsinə görə bərabərsürətli və dəyişənsürətli (sürətlənən/yavaşiyan) hərəkət növləri var.
+(Məsələn: Yuxarıdan aşağı düz düşən yağış damcısı düzxətli hərəkət edir, döngəni dönən maşın əyrixətli hərəkət edir; metro qatarı stansiyalar arasında sürətlənir və yavaşayır, yəni dəyişənsürətli hərəkət edir).
+
+Nisbi hərəkət: Bir cismin hərəkətinin hansı hesablama cisminə nəzərən baxılmasından asılı olaraq dəyişməsidir. 
+(Məsələn: Qatarın daxilində oturan sərnişin qatara nəzərən sükunətdədir (hərəkətsizdir), amma yerə nəzərən qatarla eyni sürətlə hərəkət edir; yan-yana eyni sürətlə gedən iki maşın bir-birinə nəzərən hərəkətsiz görünür).
+
+Hesabat sistemi: Hesablama cismi, onunla bağlı koordinat sistemi və zamanı ölçən cihazdan (saatdan) ibarətdir.
+
+5. Mexaniki enerji. Potensial və kinetik enerji
+
+Kinetik enerji (Ek = m * v^2 / 2): Cismin hərəkəti sayəsində malik olduğu enerjidir. Sürət və kütlə artdıqca kinetik enerji də artır.
+(Məsələn: Uçan güllənin və ya böyük sürətlə gedən qatarın kinetik enerjisi çox böyükdür və qarşısına çıxan maneəni dağıda bilir; axan çay suyunun kinetik enerjisi).
+
+Potensial enerji (Ep = m * g * h): Cisimlərin qarşılıqlı vəziyyətindən (məsələn, yer səthindən olan hündürlüyündən) asılı olan enerjidir.
+(Məsələn: Damda dayanan kərpicin yerə nəzərən potensial enerjisi var, çünki düşəndə iş görə bilər; dartılmış yayın və ya ox atmaq üçün gərilmiş yayın potensial enerjisi var).
+
+7. Arximed qanunu və geologiya/geofizika mühəndisliyində tətbiqi
+
+Arximed qanunu (FA = rho * g * V): Mayeyə və ya qaza batırılmış cismə onun sıxışdırıb çıxardığı mayenin çəkisinə bərabər olan və şaquli yuxarı yönələn itələyici qüvvə təsir edir.
+(Məsələn: Suda ağır daşı qaldırmağın havaya nisbətən daha asan olması; dənizdə nəhəng gəmilərin batmadan üzməsi; içi heliumla dolu şarın göyə ucalması).
+
+Geofizikada tətbiqləri:
+1. İzostaziya (İzostatik tarazlıq): Yer qabığı özündən daha sıx və plastik olan üst mantiya üzərində Arximed qanununa uyğun olaraq üzür. Hündür dağların kütləsi çox olduğundan mantiyaya daha dərindən batır və orada "kök" əmələ gətirir.
+2. Petrofizika: Laboratoriyada süxur nümunələrinin (kernlərin) sıxlığını təyin etmək üçün onları əvvəlcə havada, sonra isə suda çəkirlər. Aralarındakı çəki fərqi (Arximed qüvvəsi) süxurun həcmini və sıxlığını hesablamağa imkan verir.
+
+33. Yeraltı laylarda təzyiqin paylanmasının neft və qaz yataqlarının formalaşmasında rolu
+
+Təzyiqin paylanması: Yeraltı laylarda iki növ təzyiq var:
+1. Litostatik təzyiq: Üst qatlardakı süxurların ağırlığı ilə yaranan təzyiqdir (hər kilometrdə ~25 MPa artır).
+2. Hidrostatik təzyiq: Məsamələrdəki su sütununun təzyiqidir (hər kilometrdə ~10 MPa artır).
+
+Yataqların formalaşmasında rolu: 
+Neft və qaz ana süxurda yarandıqdan sonra yüksək litostatik təzyiq və sıxlıq fərqi (üzgülük qüvvəsi) hesabına yuxarıya doğru miqrasiya edir. Onlar keçirici olmayan qatlara (tələlərə) çatana qədər hərəkət edir və orada toplanaraq yataq əmələ gətirir. Tələnin daxilində mayelər sıxlıqlarına görə paylanır: ən üstdə qaz, ortada neft, ən altdə isə su yerləşir.
+
+16. İstilik tarazlığı. Temperatur anlayışı
+
+İstilik tarazlığı: Temperaturu fərqli olan cisimlər bir-birinə toxunduqda isti cisim soyuyur, soyuq cisim isə qızır. Temperaturları bərabərləşdikdən sonra istilik ötürülməsi dayanır və istilik tarazlığı yaranır.
+(Məsələn: İsti çayın içinə salınmış soyuq metal qaşığın qızması və çayın bir qədər soyuması; otağa qoyulan buzun əriyib otaq temperaturuna çatması).
+
+Temperatur: Cismi təşkil edən molekulların xaotik hərəkətinin orta kinetik enerjisinin (yəni molekulların hərəkət sürətinin) ölçüsüdür.
+(Məsələn: Cisim nə qədər istidirsə, onun molekulları bir o qədər sürətlə rəqs edir).
+
+Yer qabığında temperatur paylanması: Yerin dərinliyinə endikcə temperatur hər kilometrdə orta hesabla 30°C artır (geotermik qradiyent). Bu səbəbdən 3-4 km dərinlikdəki neft-qaz laylarında temperatur 100°C-dən çox olur.
+

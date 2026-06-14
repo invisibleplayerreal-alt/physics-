@@ -1,0 +1,56 @@
+Fizika;
+
+Bilet 8;
+
+6. Harmonik rəqslərin geofiziki proseslərdə tətbiqi
+34. Qaz molekulları arasında qarşılıqlı təsir qüvvələri və lay şəraiti
+21. Reaktiv hərəkət və geofiziki cihazlarda tətbiqi
+14. Termodinamikanın II qanununun geologiyada tətbiqi
+7. Arximed qanunununun geologiya və geofizika mühəndisliyində tətbiqi
+
+Cavab;
+
+
+6. Harmonik rəqslər. Koordinat, sürət və təcil
+
+Harmonik rəqslər: Cismin koordinatının zamana görə sinus və ya kosinus qanunu ilə dəyişdiyi hərəkətdir: x(t) = A * cos(omega * t).
+(Məsələn: Divar saatının rəqqasının sağa-sola getməsi; gitara siminin titrəməsi; yaydan asılmış yükün yuxarı-aşağı rəqsi).
+
+Koordinat (x): Cismin tarazlıq vəziyyətindən (orta nöqtədən) uzaqlıq məsafəsidir.
+(Məsələn: Yellənçəyin tam ortadan hansı məsafəyə qədər uzaqlaşdığını ölçmək).
+
+Sürət (v): Koordinatın zamana görə birinci törəməsidir. Rəqs edən cismin hərəkət sürətini göstərir.
+(Məsələn: Yellənçək tam orta (tarazlıq) nöqtədən keçəndə sürəti ən maksimum olur, ən kənar nöqtələrdə isə sıfıra bərabərdir).
+
+Təcil (a): Sürətin zamana görə törəməsidir və cismin sürətinin nə qədər tez dəyişdiyini göstərir. Təcil həmişə tarazlıq nöqtəsinə doğru yönəlir.
+(Məsələn: Yellənçək ən kənar nöqtəyə çatanda dayanır və geriyə doğru ən böyük təcillə hərəkətə başlayır).
+
+34. Qaz molekulları arasında qarşılıqlı təsir qüvvələri və lay şəraiti
+
+Molekullararası qarşılıqlı təsir: Qaz molekulları yaxın məsafədə bir-birini itələyir, orta məsafədə isə cəzb edir (Lennard-Cons potensialı).
+
+Lay şəraiti: Quyunun dərinliklərində təzyiq çox yüksək (məsələn, 30-50 MPa) olduğu üçün qaz molekulları bir-birinə çox yaxın məsafədə yerləşir. Bu zaman molekullararası cazibə və itələmə qüvvələri böyük rol oynayır və qaz artıq ideal qaz yox, real qaz kimi davranır. Yataqdan qaz hasil edildikcə təzyiq düşür və qaz genişlənərək quyu boyunca hərəkət edir.
+
+21. Reaktiv hərəkət və geofiziki cihazlarda tətbiqi
+
+Reaktiv hərəkət: Cismin özündən müəyyən bir kütləni (qazı) böyük sürətlə ayırması nəticəsində əks istiqamətdə qazandığı hərəkətdir. İmpulsun saxlanması qanununa əsaslanır.
+(Məsələn: Havası doldurulmuş şarın ağzını açdıqda havanın bir tərəfə, şarın isə əks tərəfə uçması; kosmik raketlərin və reaktiv təyyarələrin hərəkəti).
+
+Geofiziki cihazlarda tətbiqi: Quyu daxilində laylardan neftin quyuya axmasını təmin etmək üçün quyu divarını deşən "perforator" cihazları istifadə olunur. Perforatordakı kumulyativ yüklərin partlaması zamanı yaranan yüksək sürətli reaktiv qaz şırnağı polad borunu və süxuru asanlıqla dəlib keçir.
+
+14. Termodinamikanın II qanunu və geologiyada tətbiqi
+
+Termodinamikanın II qanunu: İstilik öz-özünə soyuq cisimdən isti cismə keçə bilməz. Hər hansı qapalı sistemdə xaotiklik (entropiya) daim artmağa meyllidir.
+(Məsələn: Stolun üstünə qoyulmuş isti çay öz-özünə soyuyur və istiliyini otağa verir, amma otağın istiliyini alıb öz-özünə yenidən qıza bilməz; otaqda buraxılan ətir molekulları otağa dağılır, amma heç vaxt öz-özünə yenidən şüşənin içinə yığılmır).
+
+Geologiyada tətbiqi: Yer qabığında baş verən tektonik hərəkətlər, zəlzələlər və vulkan püskürmələri geri dönməyən proseslərdir. Bu proseslər zamanı böyük mexaniki enerji istiliyə və seysmik dalğalara çevrilərək ətrafa yayılır və Yerin ümumi entropiyasını artırır. Maqmanın soyuyub kristallaşaraq müxtəlif minerallar əmələ gətirməsi də bu qanunla izah olunur.
+
+7. Arximed qanunu və geologiya/geofizika mühəndisliyində tətbiqi
+
+Arximed qanunu (FA = rho * g * V): Mayeyə və ya qaza batırılmış cismə onun sıxışdırıb çıxardığı mayenin çəkisinə bərabər olan və şaquli yuxarı yönələn itələyici qüvvə təsir edir.
+(Məsələn: Suda ağır daşı qaldırmağın havaya nisbətən daha asan olması; dənizdə nəhəng gəmilərin batmadan üzməsi; içi heliumla dolu şarın göyə ucalması).
+
+Geofizikada tətbiqləri:
+1. İzostaziya (İzostatik tarazlıq): Yer qabığı özündən daha sıx və plastik olan üst mantiya üzərində Arximed qanununa uyğun olaraq üzür. Hündür dağların kütləsi çox olduğundan mantiyaya daha dərindən batır və orada "kök" əmələ gətirir.
+2. Petrofizika: Laboratoriyada süxur nümunələrinin (kernlərin) sıxlığını təyin etmək üçün onları əvvəlcə havada, sonra isə suda çəkirlər. Aralarındakı çəki fərqi (Arximed qüvvəsi) süxurun həcmini və sıxlığını hesablamağa imkan verir.
+

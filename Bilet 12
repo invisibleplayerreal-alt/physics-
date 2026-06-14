@@ -1,0 +1,65 @@
+Fizika;
+
+Bilet 12;
+
+19. Cazibə qüvvəsi və Kepler qanunlarının geofizikada tətbiqi
+38. Molekulyar kinetik nəzəriyyənin əsas müddəaları
+23. Əyrixətli hərəkətdə sürət və təcilin geofizikada tətbiqi
+4. Mexaniki dalğalar və onların elastik mühitdə yayılma sürəti
+22. Süxurların deformasiyası və geodinamik hadisələr
+
+Cavab;
+
+
+19. Cazibə qüvvəsi və Kepler qanunlarının geofizikada tətbiqi
+
+Ümumdünya cazibə qanunu (F = G * m1 * m2 / r^2): Kainatdakı bütün cisimlər bir-birini kütlələrinin hasili ilə düz, aralarındakı məsafənin kvadratı ilə tərs mütənasib olan qüvvə ilə cəzb edir.
+(Məsələn: Yerin bizi yer səthində saxlaması və havaya uçmağa qoymaması; Ayın Yerin ətrafında fırlanması; dənizlərdə qabarma və çəkilmə hadisələri).
+
+Kepler qanunları: Planetlərin Günəş ətrafında elliptik orbitlər üzrə necə hərəkət etdiyini göstərən 3 fundamental qanundur.
+
+Geofizikada tətbiqi:
+Qravimetrik kəşfiyyat: Yer səthində sərbəstdüşmə təcilinin (g) qiyməti yerin daxilindəki süxurların sıxlığından asılı olaraq dəyişir. Əgər yerdə sıxlığı böyük olan filiz yataqları varsa, cazibə qüvvəsi normadan çox olur (müsbət anomaliya). Əgər yeraltında duz günbəzləri və ya boşluqlar varsa, sıxlıq az olduğu üçün g-nin qiyməti az olur (mənfi anomaliya). Qravimetr cihazı ilə bu kiçik fərqləri ölçərək yataqların yeri təyin olunur.
+
+38. Süxurlarda molekulyar kinetik nəzəriyyənin əsas anlayışları
+
+Süxurların molekulyar quruluşu: Süxurlar bərk mineral karkasdan və onların arasındakı məsamələrdə yerləşən maye (su, neft) və ya qaz molekullarından ibarətdir.
+
+Diffuziya: Məsamələr daxilində molekullar konsentrasiya fərqi hesabına xaotik hərəkət edərək yayılır.
+(Məsələn: Neft-qaz yataqlarında qaz molekullarının milyon illər ərzində kiçik məsamələrdən süzülüb yuxarı laylara miqrasiya etməsi).
+
+Knudsen diffuziyası: Şist qazı yataqlarında məsamələrin ölçüsü çox kiçik (nanometr səviyyəsində) olduğu üçün qaz molekulları tez-tez məsamə divarlarına çırpılır. Bu halda diffuziya sürəti adi şəraitdən çox fərqli olur və qazın laydan quyuya süzülmə sürətini məhdudlaşdırır.
+
+23. Əyrixətli hərəkət. Tangensial və normal təcil. Geofiziki məna
+
+Əyrixətli hərəkət: Trayektoriyası əyri xətdən ibarət olan hərəkətdir. Sürət daim trayektoriyaya toxunan istiqamətdə yönəlir.
+(Məsələn: Saat əqrəbinin uc nöqtəsinin hərəkəti; avtomobilin döngəni dönməsi).
+
+Tangensial təcil (a_tau): Sürətin modulunun (qiymətinin) zaman keçdikcə necə dəyişdiyini göstərir. Trayektoriyaya toxunan yönəlir.
+(Məsələn: Avtomobil döngəni dönərkən qazı basıb sürəti 40 km/s-dən 60 km/s-ə çatdırırsa, tangensial təcil yaranır).
+
+Normal təcil (a_n = v^2 / R): Sürətin istiqamətinin zaman keçdikcə dəyişməsini göstərir. Həmişə trayektoriyanın mərkəzinə yönəlir (mərkəzəyönəlmə təcili).
+(Məsələn: Avtomobil sabit 50 km/s sürətlə döngəni dönəndə sürətin qiyməti dəyişməsə də, istiqaməti dəyişdiyi üçün mərkəzəyönəlmə təcili yaranır).
+
+Geofiziki məna: Seysmik dalğalar yerin altında müxtəlif sıxlıqlı qatlardan keçərkən əyilir (refraksiya edir) və trayektoriyaları əyrixətli olur. Dalğanın yayılma istiqamətinin lay sərhədlərində dəyişməsini hesablamaq üçün normal təcil prinsiplərindən istifadə olunur.
+
+4. Mexaniki dalğalar və elastik mühitdə yayılma sürəti. Dalğa tənliyi
+
+Mexaniki dalğa: Rəqslərin elastik mühitdə (su, hava, süxur) yayılması prosesidir. Dalğa enerji daşıyır, amma maddə daşımır.
+(Məsələn: Suya daş atdıqda yaranan dairəvi dalğalar su molekullarını kənara aparmır, sadəcə rəqsi digər molekullara ötürür; havada yayılan səs dalğası).
+
+Yayılma sürəti (v): Dalğanın mühitdə hansı sürətlə getməsidir. Sürət mühitin elastikliyindən və sıxlığından asılıdır.
+(Məsələn: Dəmir relsə vurduqda səs havaya nisbətən dəmirdə çox daha tez yayılır; seysmik dalğalar bərk süxurlarda (qranitdə) qumlu mühitə nisbətən daha sürətlə yayılır).
+
+Dalğa tənliyi: Rəqs edən hissəciyin fəzada yerini (koordinatını) zamanın funksiyası olaraq ifadə edən riyazi düsturdur: y(x, t) = A * cos(omega * t - k * x).
+(Məsələn: Seysmik dalğanın yerin altından gələrkən müəyyən bir saniyədə torpağı nə qədər silkələyəcəyini hesablamaq üçün istifadə olunur).
+
+22. Süxurların deformasiya növləri və tektonik proseslər
+
+Deformasiya: Xarici qüvvələrin təsiri altında cismin forma və ölçülərinin dəyişməsidir.
+1. Elastiki deformasiya: Qüvvə tətbiqi dayandırıldıqdan sonra cismin öz ilkin formasına tam qayıtmasıdır. (Məsələn: Rezini dartıb buraxdıqda əvvəlki vəziyyətinə qayıtması).
+2. Plastik deformasiya: Qüvvə kəsildikdən sonra cismin əvvəlki formasına qayıtmaması, qalıq deformasiyanın qalmasıdır. (Məsələn: Plastilini sıxıb buraxdıqda əzilmiş vəziyyətdə qalması).
+3. Kövrək deformasiya (Qırılma): Gərginlik süxurun möhkəmlik həddini keçdikdə süxur sınır və çatlayır. (Məsələn: Quru budağı əyəndə qırılması).
+
+Tektonik proseslərdə: Yer qabığındakı süxur təbəqələri milyonlarla il ərzində yüksək təzyiq və temperatur altında plastik deformasiyaya uğrayaraq dalğavari qırışlar (antiklin tələlər) əmələ gətirir. Neft və qaz məhz bu antiklin qırışların zirvələrində toplanır. Kövrək deformasiyalar isə tektonik yarıqları və zəlzələləri yaradır.
+

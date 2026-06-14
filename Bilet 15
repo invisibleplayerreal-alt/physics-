@@ -1,0 +1,59 @@
+Fizika;
+
+Bilet 15;
+
+25. Elastiklik qüvvəsi. Sürtünmə qüvvəsi
+5. Enerjinin saxlanma qanunu. Kinetik və potensial enerji
+4. Mexaniki dalğalar və onların elastik mühitdə yayılma sürəti
+11. Molekulyar kinetik nəzəriyyənin əsas tənliyi
+40. Termodinamikanın I və II qanunlarının geologiyada tətbiqləri
+
+Cavab;
+
+
+25. Elastiklik və sürtünmə qüvvələri
+
+Elastiklik qüvvəsi (F = -k * x): Deformasiya zamanı yaranan və cismi öz əvvəlki vəziyyətinə qaytarmağa çalışan qüvvədir.
+(Məsələn: Yayı dartdıqda yayda yaranan və onu sıxmağa çalışan qüvvə; süxur sıxıldıqda yaranan elastiklik qüvvəsi).
+
+Sürtünmə qüvvəsi (F_s = mu * N): Cismin digər cismin səthi üzrə hərəkəti zamanı yaranan və hərəkətin əksinə yönələn qüvvədir.
+(Məsələn: Yolda gedən maşın təkərlərinin sürtünməsi; buz üzərində sürtünmənin az olması).
+
+Geoloji proseslərdə rolu: Tektonik yarıqlar boyunca süxur blokları sürtünmə qüvvəsi hesabına hərəkətsiz qalaraq gərginlik toplayır. Blokların topladığı elastiklik qüvvəsi sürtünmə qüvvəsini aşdıqda anidən sürüşmə baş verir. Bu an yığılmış böyük elastik potensial enerji seysmik dalğalar şəklində boşalır (zəlzələ baş verir).
+
+5. Mexaniki enerji. Potensial və kinetik enerji
+
+Kinetik enerji (Ek = m * v^2 / 2): Cismin hərəkəti sayəsində malik olduğu enerjidir. Sürət və kütlə artdıqca kinetik enerji də artır.
+(Məsələn: Uçan güllənin və ya böyük sürətlə gedən qatarın kinetik enerjisi çox böyükdür və qarşısına çıxan maneəni dağıda bilir; axan çay suyunun kinetik enerjisi).
+
+Potensial enerji (Ep = m * g * h): Cisimlərin qarşılıqlı vəziyyətindən (məsələn, yer səthindən olan hündürlüyündən) asılı olan enerjidir.
+(Məsələn: Damda dayanan kərpicin yerə nəzərən potensial enerjisi var, çünki düşəndə iş görə bilər; dartılmış yayın və ya ox atmaq üçün gərilmiş yayın potensial enerjisi var).
+
+4. Mexaniki dalğalar və elastik mühitdə yayılma sürəti. Dalğa tənliyi
+
+Mexaniki dalğa: Rəqslərin elastik mühitdə (su, hava, süxur) yayılması prosesidir. Dalğa enerji daşıyır, amma maddə daşımır.
+(Məsələn: Suya daş atdıqda yaranan dairəvi dalğalar su molekullarını kənara aparmır, sadəcə rəqsi digər molekullara ötürür; havada yayılan səs dalğası).
+
+Yayılma sürəti (v): Dalğanın mühitdə hansı sürətlə getməsidir. Sürət mühitin elastikliyindən və sıxlığından asılıdır.
+(Məsələn: Dəmir relsə vurduqda səs havaya nisbətən dəmirdə çox daha tez yayılır; seysmik dalğalar bərk süxurlarda (qranitdə) qumlu mühitə nisbətən daha sürətlə yayılır).
+
+Dalğa tənliyi: Rəqs edən hissəciyin fəzada yerini (koordinatını) zamanın funksiyası olaraq ifadə edən riyazi düsturdur: y(x, t) = A * cos(omega * t - k * x).
+(Məsələn: Seysmik dalğanın yerin altından gələrkən müəyyən bir saniyədə torpağı nə qədər silkələyəcəyini hesablamaq üçün istifadə olunur).
+
+11. Molekulyar kinetik nəzəriyyənin əsasları və əsas müddəaları
+
+Molekulyar kinetik nəzəriyyənin (MKN) 3 əsas müddəası:
+1. Bütün maddələr atom və molekullardan təşkil olunmuşdur və aralarında boşluqlar var. (Məsələn: Suyu spirtlə qarışdıranda ümumi həcm kiçilir, çünki su molekulları spirt molekulları arasındakı boşluqlara girir).
+2. Bu zərrəciklər daim, nizamsız və xaotik istilik hərəkətindədir. (Məsələn: Otağın bir küncünə vurulan ətirin iyinin bütün otağa yayılması - diffuziya hadisəsi; suya tökülən mürəkkəbin öz-özünə yayılması).
+3. Zərrəciklər arasında eyni zamanda həm cazibə, həm də itələmə qüvvələri mövcuddur. (Məsələn: Polad teli dartıb qırmaq çətindir (cazibə), polad kubu sıxıb həcmini kiçiltmək də çətindir (itələmə)).
+
+MKN-nin əsas tənliyi (P = 1/3 * rho * v^2 = 2/3 * n * Ek): Qazın təzyiqinin onun molekullarının konsentrasiyasından (n) və bir molekulun orta hərəkət kinetik enerjisindən (Ek) necə asılı olduğunu göstərir. Təzyiq molekulların qabın divarlarına çırpılması nəticəsində yaranır.
+
+40. Termodinamikanın I və II qanunlarının geologiyada tətbiqləri
+
+Termodinamikanın I qanunu (Q = Delta U + A): Sistemə verilən istilik daxili enerjinin artmasına və işin görülməsinə sərf olunur (enerjinin saxlanması).
+(Məsələn: Maqmanın yer səthinə doğru yüksələrkən genişlənməsi və ətraf süxurları itələyərək iş görməsi; adiabatik genişlənmə zamanı maqmanın soyuyub kristallaşması).
+
+Termodinamikanın II qanunu: İstilik öz-özünə soyuqdan istiyə keçə bilməz və qapalı sistemdə xaotiklik (entropiya) daim artır.
+(Məsələn: Tektonik hərəkətlər, zəlzələlər və vulkan püskürmələri geri dönməyən proseslərdir. Onlar zamanı yığılmış mexaniki enerji seysmik dalğalara və istiliyə çevrilərək yayılır və ümumi entropiyanı artırır).
+

@@ -1,0 +1,62 @@
+Fizika;
+
+Bilet 1;
+
+2. Mexaniki iş, güc və onların vahidləri
+3. İmpuls və enerjinin saxlanma qanunlarının geofizikada tətbiqləri
+4. Mexaniki dalğalar və onların elastik mühitdə yayılma sürəti. Dalğa tənliyi.
+10. İdeal qazın daxili enerjisi. Sərbəstlik dərəcəsi
+15. Buxarlanmanın sürətinə təsir edən əsas amillər. Doymuş və doymamış buxar
+
+Cavab;
+
+
+2. Mexaniki iş, güc və onların vahidləri
+
+İş (A = F * s): Qüvvə tətbiq edərək cismin yerini dəyişməkdir. Vahidi: Coul (C). 
+(Məsələn: Yerdəki ağır qutunu qaldırıb rəfə qoyanda qüvvə tətbiq edirsən və qutunun yerini dəyişirsən deyə iş görürsən; sönmüş avtomobili itələyib hərəkətə gətirəndə iş görürsən. Amma ağır bir divarı nə qədər itələsən də tərpənmirsə, iş sıfıra bərabərdir).
+
+Güc (N = A / t): İşin nə qədər tez (hansı sürətlə) görüldüyünü göstərir. Vahidi: Vatt (Vt). 
+(Məsələn: İki fərqli traktor eyni tarlanı şumlayır, amma bunu daha tez edən traktor daha güclüdür; pilləkənləri qaça-qaça çıxan insan, yavaş-yavaş çıxan insandan daha çox güc sərf edir).
+
+3. İmpuls və enerjinin saxlanma qanunları
+
+İmpuls (p = m * v): Cismin kütləsi ilə sürətinin hasilinə bərabər olan vektorial kəmiyyətdir (hərəkət miqdarı).
+(Məsələn: Sürətlə gələn yüngül tennis topunu tutmaq asandır, amma eyni sürətlə gələn ağır daşı tutmaq çox çətindir, çünki daşın impulsu daha böyükdür).
+
+İmpulsun saxlanması qanunu: Sistemə kənar qüvvə təsir etmirsə, sistemin toqquşmadan əvvəlki tam impulsu toqquşmadan sonrakı tam impulsuna bərabər olur.
+(Məsələn: İki bilyard şarının toqquşub müxtəlif sürətlərlə dağılması; tüfəngdən atəş açarkən güllənin irəli uçması və tüfəngin geriyə təpməsi).
+
+Enerjinin saxlanması qanunu: Enerji yoxdan yaranmır və itmir, sadəcə bir formadan başqasına keçir.
+(Məsələn: Avtomobil tormoz verəndə onun kinetik (hərəkət) enerjisi sürtünmə hesabına təkərlərin və əyləcin istilik enerjisinə çevrilir; hündürlükdən tökülən suyun potensial enerjisi su elektrik stansiyasında elektrik enerjisinə çevrilir).
+
+4. Mexaniki dalğalar və elastik mühitdə yayılma sürəti. Dalğa tənliyi
+
+Mexaniki dalğa: Rəqslərin elastik mühitdə (su, hava, süxur) yayılması prosesidir. Dalğa enerji daşıyır, amma maddə daşımır.
+(Məsələn: Suya daş atdıqda yaranan dairəvi dalğalar su molekullarını kənara aparmır, sadəcə rəqsi digər molekullara ötürür; havada yayılan səs dalğası).
+
+Yayılma sürəti (v): Dalğanın mühitdə hansı sürətlə getməsidir. Sürət mühitin elastikliyindən və sıxlığından asılıdır.
+(Məsələn: Dəmir relsə vurduqda səs havaya nisbətən dəmirdə çox daha tez yayılır; seysmik dalğalar bərk süxurlarda (qranitdə) qumlu mühitə nisbətən daha sürətlə yayılır).
+
+Dalğa tənliyi: Rəqs edən hissəciyin fəzada yerini (koordinatını) zamanın funksiyası olaraq ifadə edən riyazi düsturdur: y(x, t) = A * cos(omega * t - k * x).
+(Məsələn: Seysmik dalğanın yerin altından gələrkən müəyyən bir saniyədə torpağı nə qədər silkələyəcəyini hesablamaq üçün istifadə olunur).
+
+10. İdeal qazın daxili enerjisi. Sərbəstlik dərəcəsi
+
+Daxili enerji (U = (i/2) * (m/M) * R * T): İdeal qaz molekullarının xaotik istilik hərəkətinin kinetik enerjilərinin cəmidir. İdeal qazın daxili enerjisi yalnız onun temperaturundan asılıdır (qaz qızdıqca enerjisi artır).
+(Məsələn: Qaz balonunu qızdırdıqda daxilindəki molekulların hərəkəti sürətlənir və daxili enerjisi artır. Qaz izotermik genişləndikdə isə temperatur sabit qaldığı üçün daxili enerjisi dəyişmir).
+
+Sərbəstlik dərəcəsi (i): Molekulun fəzada neçə fərqli istiqamətdə (tərzdə) sərbəst hərəkət edə biləcəyini göstərən ədəddir.
+(Məsələn: Helium kimi biratomlu qazlar yalnız fəzada irəliləyə bilir (i=3); Oksigen kimi ikiatomlu qazlar həm irəliləyir, həm də fırlanır (i=5); Su buxarı kimi çoxatomlu qazlar üçün i=6 olur).
+
+15. Doymuş və doymamış buxarlar. Qaynama
+
+Doymamış buxar: Hələ maksimum həddinə çatmamış, temperaturu dəyişmədən əlavə maye buxarlandıra bilən buxardır.
+(Məsələn: Açıq stəkanda qalan suyun buxarlanması. Hava doymamış buxarla dolu olduqda buxarlanma davam edir).
+
+Doymuş buxar: Öz mayesi ilə dinamik tarazlıqda olan buxardır. Yəni vahid zamanda mayedən çıxan molekulların sayı ilə mayeyə qayıdan (kondensasiya olan) molekulların sayı bərabərdir.
+(Məsələn: Ağzı bağlı qabda suyun səviyyəsi dəyişmir, çünki buxarlanma və kondensasiya eyni sürətlə gedir).
+
+Qaynama: Buxarlanma prosesinin yalnız mayenin səthindən deyil, həm də onun bütün daxilindən (qabarcıqlar şəklində) getməsidir. Maye o zaman qaynayır ki, onun daxilindəki doymuş buxarın təzyiqi çöldəki xarici təzyiqə bərabər olsun (P_doymuş >= P_xarici).
+(Məsələn: Dəniz səviyyəsində su 100°C-də qaynayır. Amma dağ başında təzyiq az olduğu üçün su daha aşağı temperaturda (məsələn, 90°C-də) qaynamağa başlayır).
+

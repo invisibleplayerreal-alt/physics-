@@ -1,0 +1,62 @@
+Fizika;
+
+Bilet 14;
+
+25. Elastiklik qüvvəsinin təsiri altında cismin hərəkəti
+29. Konservativ və qeyri-konservativ qüvvələr
+6. Riyazi və fiziki rəqqas
+4. Mexaniki dalğalar və onların elastik mühitdə yayılma sürəti
+10. İdeal qazın daxili enerjisi və qaz laylarında sərbəstlik dərəcəsi
+
+Cavab;
+
+
+25. Elastiklik və sürtünmə qüvvələri
+
+Elastiklik qüvvəsi (F = -k * x): Deformasiya zamanı yaranan və cismi öz əvvəlki vəziyyətinə qaytarmağa çalışan qüvvədir.
+(Məsələn: Yayı dartdıqda yayda yaranan və onu sıxmağa çalışan qüvvə; süxur sıxıldıqda yaranan elastiklik qüvvəsi).
+
+Sürtünmə qüvvəsi (F_s = mu * N): Cismin digər cismin səthi üzrə hərəkəti zamanı yaranan və hərəkətin əksinə yönələn qüvvədir.
+(Məsələn: Yolda gedən maşın təkərlərinin sürtünməsi; buz üzərində sürtünmənin az olması).
+
+Geoloji proseslərdə rolu: Tektonik yarıqlar boyunca süxur blokları sürtünmə qüvvəsi hesabına hərəkətsiz qalaraq gərginlik toplayır. Blokların topladığı elastiklik qüvvəsi sürtünmə qüvvəsini aşdıqda anidən sürüşmə baş verir. Bu an yığılmış böyük elastik potensial enerji seysmik dalğalar şəklində boşalır (zəlzələ baş verir).
+
+29. Konservativ və qeyri-konservativ qüvvələr
+
+Konservativ (mühafizəkar) qüvvələr: Gördüyü iş hərəkət trayektoriyasından asılı olmayan, yalnız başlanğıc və son nöqtələrlə müəyyən olunan qüvvələrdir. Qapalı yolda gördüyü tam iş sıfırdır.
+(Məsələn: Cazibə qüvvəsi, elastiklik qüvvəsi. Bir cismi yerdən qaldırıb yenidən yerə qoysaq, cazibə qüvvəsinin gördüyü cəmi iş sıfırdır).
+
+Qeyri-konservativ qüvvələr: Gördüyü iş trayektoriyanın uzunluğundan asılı olan qüvvələrdir. Qapalı yolda gördüyü iş sıfırdan fərqlidir.
+(Məsələn: Sürtünmə qüvvəsi, havanın müqavimət qüvvəsi. Bir qutunu masa üzərində dairəvi cızaraq sürüyüb əvvəlki yerinə gətirsək də, sürtünmə iş görür və bu iş istilik enerjisinə çevrilir).
+
+Geoloji proseslərdə: Cazibə qüvvəsi (konservativ) tektonik plitələrin hərəkətində və çökmə süxurların yığılmasında əsas rol oynayır. Süxurlar arasındakı sürtünmə (qeyri-konservativ) isə seysmik dalğa enerjisini udaraq onun sönməsinə səbəb olur.
+
+6. Riyazi və fiziki rəqqas
+
+Riyazi rəqqas: Uzadılmayan və çəkisiz sapdan asılmış maddi nöqtədir. Rəqs dövrü sapın uzunluğundan (l) və sərbəstdüşmə təcilindən (g) asılıdır: T = 2 * pi * sqrt(l / g).
+(Məsələn: Uzun sapdan asılmış kiçik ağır kürənin sağa-sola rəqsi; divar saatının yellənən rəqqası).
+
+Fiziki rəqqas: Ağırlaşma mərkəzindən keçməyən sabit ox ətrafında ağırlıq qüvvəsinin təsiri ilə rəqs edən bərk cisimdir.
+(Məsələn: Divara vurulmuş mismardan asılmış xətkeşin rəqs etməsi; yellənən asma qapı).
+
+Geofiziki tətbiqi: Qravimetriyada sərbəstdüşmə təcilini (g) ölçmək üçün rəqqaslı cihazlardan istifadə olunur. Dövr (T) və sapın uzunluğu (l) dəqiqliklə ölçülərək yerin cazibə təcili g = 4 * pi^2 * l / T^2 düsturu ilə tapılır.
+
+4. Mexaniki dalğalar və elastik mühitdə yayılma sürəti. Dalğa tənliyi
+
+Mexaniki dalğa: Rəqslərin elastik mühitdə (su, hava, süxur) yayılması prosesidir. Dalğa enerji daşıyır, amma maddə daşımır.
+(Məsələn: Suya daş atdıqda yaranan dairəvi dalğalar su molekullarını kənara aparmır, sadəcə rəqsi digər molekullara ötürür; havada yayılan səs dalğası).
+
+Yayılma sürəti (v): Dalğanın mühitdə hansı sürətlə getməsidir. Sürət mühitin elastikliyindən və sıxlığından asılıdır.
+(Məsələn: Dəmir relsə vurduqda səs havaya nisbətən dəmirdə çox daha tez yayılır; seysmik dalğalar bərk süxurlarda (qranitdə) qumlu mühitə nisbətən daha sürətlə yayılır).
+
+Dalğa tənliyi: Rəqs edən hissəciyin fəzada yerini (koordinatını) zamanın funksiyası olaraq ifadə edən riyazi düsturdur: y(x, t) = A * cos(omega * t - k * x).
+(Məsələn: Seysmik dalğanın yerin altından gələrkən müəyyən bir saniyədə torpağı nə qədər silkələyəcəyini hesablamaq üçün istifadə olunur).
+
+10. İdeal qazın daxili enerjisi. Sərbəstlik dərəcəsi
+
+Daxili enerji (U = (i/2) * (m/M) * R * T): İdeal qaz molekullarının xaotik istilik hərəkətinin kinetik enerjilərinin cəmidir. İdeal qazın daxili enerjisi yalnız onun temperaturundan asılıdır (qaz qızdıqca enerjisi artır).
+(Məsələn: Qaz balonunu qızdırdıqda daxilindəki molekulların hərəkəti sürətlənir və daxili enerjisi artır. Qaz izotermik genişləndikdə isə temperatur sabit qaldığı üçün daxili enerjisi dəyişmir).
+
+Sərbəstlik dərəcəsi (i): Molekulun fəzada neçə fərqli istiqamətdə (tərzdə) sərbəst hərəkət edə biləcəyini göstərən ədəddir.
+(Məsələn: Helium kimi biratomlu qazlar yalnız fəzada irəliləyə bilir (i=3); Oksigen kimi ikiatomlu qazlar həm irəliləyir, həm də fırlanır (i=5); Su buxarı kimi çoxatomlu qazlar üçün i=6 olur).
+

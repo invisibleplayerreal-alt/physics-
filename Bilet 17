@@ -1,0 +1,60 @@
+Fizika;
+
+Bilet 17;
+
+22. Süxurların deformasiyası və geodinamik hadisələr
+26. İdeal maye axınına impulsun saxlanma qanununun tətbiqi
+15. Doymuş və doymamış buxarlar. Qaynama
+9. İdeal qazın hal tənliyi. Klapeyron və Mendeleyev-Klapeyron tənlikləri
+17. Səs və ultrasəs dalğalarının geofiziki tədqiqatlarda tətbiqi
+
+Cavab;
+
+
+22. Süxurların deformasiya növləri və tektonik proseslər
+
+Deformasiya: Xarici qüvvələrin təsiri altında cismin forma və ölçülərinin dəyişməsidir.
+1. Elastiki deformasiya: Qüvvə tətbiqi dayandırıldıqdan sonra cismin öz ilkin formasına tam qayıtmasıdır. (Məsələn: Rezini dartıb buraxdıqda əvvəlki vəziyyətinə qayıtması).
+2. Plastik deformasiya: Qüvvə kəsildikdən sonra cismin əvvəlki formasına qayıtmaması, qalıq deformasiyanın qalmasıdır. (Məsələn: Plastilini sıxıb buraxdıqda əzilmiş vəziyyətdə qalması).
+3. Kövrək deformasiya (Qırılma): Gərginlik süxurun möhkəmlik həddini keçdikdə süxur sınır və çatlayır. (Məsələn: Quru budağı əyəndə qırılması).
+
+Tektonik proseslərdə: Yer qabığındakı süxur təbəqələri milyonlarla il ərzində yüksək təzyiq və temperatur altında plastik deformasiyaya uğrayaraq dalğavari qırışlar (antiklin tələlər) əmələ gətirir. Neft və qaz məhz bu antiklin qırışların zirvələrində toplanır. Kövrək deformasiyalar isə tektonik yarıqları və zəlzələləri yaradır.
+
+26. İdeal maye axınına impulsun saxlanma qanununun tətbiqi
+
+İdeal maye: Daxili sürtünməsi (özlülüyü) olmayan və sıxılmayan xəyali maye modelidir.
+
+Axının kəsilməzliyi (S1 * v1 = S2 * v2): Maye axan borunun en kəsik sahəsi (S) kiçildikdə, mayenin axın sürəti (v) mütənasib olaraq artır.
+(Məsələn: Bağ şlanqının ucunu barmaqla sıxıb sahəni azaltdıqda suyun daha sürətlə və uzağa fışqırması).
+
+İmpulsun saxlanması axında: Maye dar keçidlərdən sürətlə keçərkən onun hissəciklərinin impulsu artır. İmpulsun dəyişməsi laylarda təzyiq fərqlərinin yaranmasına səbəb olur. Neft və su məsaməli süxurların daxilindəki mikro-kanallardan keçərkən kəsilməzlik tənliyinə uyğun olaraq sürətlərini dəyişirlər.
+
+15. Doymuş və doymamış buxarlar. Qaynama
+
+Doymamış buxar: Hələ maksimum həddinə çatmamış, temperaturu dəyişmədən əlavə maye buxarlandıra bilən buxardır.
+(Məsələn: Açıq stəkanda qalan suyun buxarlanması. Hava doymamış buxarla dolu olduqda buxarlanma davam edir).
+
+Doymuş buxar: Öz mayesi ilə dinamik tarazlıqda olan buxardır. Yəni vahid zamanda mayedən çıxan molekulların sayı ilə mayeyə qayıdan (kondensasiya olan) molekulların sayı bərabərdir.
+(Məsələn: Ağzı bağlı qabda suyun səviyyəsi dəyişmir, çünki buxarlanma və kondensasiya eyni sürətlə gedir).
+
+Qaynama: Buxarlanma prosesinin yalnız mayenin səthindən deyil, həm də onun bütün daxilindən (qabarcıqlar şəklində) getməsidir. Maye o zaman qaynayır ki, onun daxilindəki doymuş buxarın təzyiqi çöldəki xarici təzyiqə bərabər olsun (P_doymuş >= P_xarici).
+(Məsələn: Dəniz səviyyəsində su 100°C-də qaynayır. Amma dağ başında təzyiq az olduğu üçün su daha aşağı temperaturda (məsələn, 90°C-də) qaynamağa başlayır).
+
+9. İdeal qaz hal tənliyi. Klapeyron və Mendeleyev-Klapeyron tənliyi
+
+İdeal qaz: Molekulları arasında qarşılıqlı təsir qüvvələri olmayan, toqquşmaları mütləq elastiki olan və molekullarının şəxsi həcmi nəzərə alınmayan qaz modelidir.
+(Məsələn: Normal temperatur və təzyiqdə ətrafımızdakı hava ideal qaz qanunlarına çox yaxın davranır).
+
+Mendeleyev-Klapeyron tənliyi (PV = (m/M) * RT): Qazın təzyiqi (P), həcmi (V), kütləsi (m) və mütləq temperaturu (T) arasındakı funksional əlaqəni ifadə edən əsas tənlikdir.
+(Məsələn: Avtomobil təkərindəki qaz qızdıqda (T artdıqda) təkərin təzyiqi (P) də artır; qaz balonunu sıxıb həcmini azaltdıqda daxili təzyiq artır).
+
+Klapeyron tənliyi (PV / T = const): Sabit qaz kütləsi üçün təzyiq ilə həcmin hasilinin mütləq temperatura nisbətinin həmişə sabit qaldığını bildirir.
+
+17. Səs və ultrasəs dalğalarının geofiziki tədqiqatlarda tətbiqi
+
+Səs və ultrasəs dalğaları: Maddədə yayılan mexaniki dalğalardır. İnsanın eşidə biləcəyi səs 16 Hz - 20 kHz arasındadır. 20 kHz-dən yüksək tezlikli rəqslər isə ultrasəs adlanır.
+(Məsələn: Tibbdə daxili orqanları yoxlamaq üçün istifadə olunan UZİ cihazı; yarasaların ultrasəs buraxaraq maneələri təyin etməsi).
+
+Geofiziki tədqiqatlarda (Quyu geofizikasında) tətbiqi:
+Quyu daxilinə akustik karotaj zondu endirilir və süxurlara ultrasəs göndərilir. Səsin süxurlardan keçib qəbulediciyə qayıtma müddəti ölçülür. Səs dalğası boşluqlardan (su, neft və ya qazla dolu məsamələrdən) keçəndə sürəti azalır, bərk mineral matrisdən keçəndə isə sürəti artır. Bu sürət fərqi vasitəsilə süxurun məsaməliliyi (porozluğu) və layın tərkibi dəqiqliklə müəyyən edilir.
+

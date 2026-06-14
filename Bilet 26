@@ -1,0 +1,67 @@
+Fizika;
+
+Bilet 26;
+
+5. Mexaniki enerji. Potensial və kinetik enerjinin geoloji proseslərdə rolu
+8. Maye və qazlarda təzyiqin paylanması. Paskal qanunu
+4. Mexaniki dalğalar və onların elastik mühitdə yayılma sürəti. Dalğa tənliyi
+1. Düzxətli bərabərsürətli və dəyişənsürətli hərəkətin geofiziki interpretasiyası
+19. Ümumdünya cazibə qanunu və Yerin cazibə sahəsinin enerjisi
+
+Cavab;
+
+
+5. Mexaniki enerji. Potensial və kinetik enerji
+
+Kinetik enerji (Ek = m * v^2 / 2): Cismin hərəkəti sayəsində malik olduğu enerjidir. Sürət və kütlə artdıqca kinetik enerji də artır.
+(Məsələn: Uçan güllənin və ya böyük sürətlə gedən qatarın kinetik enerjisi çox böyükdür və qarşısına çıxan maneəni dağıda bilir; axan çay suyunun kinetik enerjisi).
+
+Potensial enerji (Ep = m * g * h): Cisimlərin qarşılıqlı vəziyyətindən (məsələn, yer səthindən olan hündürlüyündən) asılı olan enerjidir.
+(Məsələn: Damda dayanan kərpicin yerə nəzərən potensial enerjisi var, çünki düşəndə iş görə bilər; dartılmış yayın və ya ox atmaq üçün gərilmiş yayın potensial enerjisi var).
+
+8. Maye və qazlarda təzyiqin paylanması. Paskal qanunu
+
+Təzyiq (P = F / S): Səthə perpendikulyar təsir edən qüvvənin həmin səthin sahəsinə nisbətinə bərabər olan kəmiyyətdir. Vahidi: Paskal (Pa).
+(Məsələn: İti bıçaq kiçik sahəyə malik olduğu üçün böyük təzyiq yaradır və çörəyi asan kəsir; enli xizək qar üstündə təzyiqi azaldır deyə qara batmırsan).
+
+Paskal qanunu: Qapalı qabdakı maye və ya qazın hər hansı bir hissəsinə edilən xarici təzyiq heç bir zəifləmə olmadan onun hər bir nöqtəsinə bərabər ötürülür.
+(Məsələn: Diş pastası qutusunu istənilən yerdən sıxdıqda pastanın ucdan çıxması; avtomobilləri qaldıran hidravlik domkratların işi).
+
+Hidrostatik təzyiq (P = rho * g * h): Mayenin öz ağırlığı hesabına yaratdığı təzyiqdir. Dərinlik (h) artdıqca təzyiq də artır.
+(Məsələn: Dənizin dibinə endikcə suyun təzyiqinin artması və qulaqlarımızın tutulması; quyularda hər 10 metr dərinlikdə su təzyiqinin təxminən 1 atmosfer artması).
+
+4. Mexaniki dalğalar və elastik mühitdə yayılma sürəti. Dalğa tənliyi
+
+Mexaniki dalğa: Rəqslərin elastik mühitdə (su, hava, süxur) yayılması prosesidir. Dalğa enerji daşıyır, amma maddə daşımır.
+(Məsələn: Suya daş atdıqda yaranan dairəvi dalğalar su molekullarını kənara aparmır, sadəcə rəqsi digər molekullara ötürür; havada yayılan səs dalğası).
+
+Yayılma sürəti (v): Dalğanın mühitdə hansı sürətlə getməsidir. Sürət mühitin elastikliyindən və sıxlığından asılıdır.
+(Məsələn: Dəmir relsə vurduqda səs havaya nisbətən dəmirdə çox daha tez yayılır; seysmik dalğalar bərk süxurlarda (qranitdə) qumlu mühitə nisbətən daha sürətlə yayılır).
+
+Dalğa tənliyi: Rəqs edən hissəciyin fəzada yerini (koordinatını) zamanın funksiyası olaraq ifadə edən riyazi düsturdur: y(x, t) = A * cos(omega * t - k * x).
+(Məsələn: Seysmik dalğanın yerin altından gələrkən müəyyən bir saniyədə torpağı nə qədər silkələyəcəyini hesablamaq üçün istifadə olunur).
+
+1. Mexaniki hərəkət. Maddi nöqtə, yol və yerdəyişmə
+
+Mexaniki hərəkət: Zaman keçdikcə bir cismin digər cisimlərə nəzərən yerini (vəziyyətini) dəyişməsidir. 
+(Məsələn: Yolla gedən avtomobilin yol kənarındakı ağaclara və ya binalara nəzərən yerini dəyişməsi; göydə uçan təyyarənin buludlara nəzərən hərəkəti).
+
+Maddi nöqtə: Verilmiş hərəkət şəraitində ölçüləri nəzərə alınmayan, lakin kütləsi olan cisimdir. 
+(Məsələn: Yerin Günəş ətrafında hərəkətini öyrənərkən Yer maddi nöqtə qəbul edilir, çünki aralarındakı məsafə Yerin öz ölçüsündən dəfələrlə böyükdür; Bakıdan Gəncəyə gedən qatar maddi nöqtədir).
+
+Yol (L): Cismin hərəkəti zamanı cızdığı xəttin (trayektoriyanın) uzunluğudur. Skalyar kəmiyyətdir (istiqaməti yoxdur, mənfi ola bilməz).
+(Məsələn: Evdən çıxıb mağazaya gedərkən keçdiyin bütün döngələrin və küçələrin cəmi uzunluğu, məsələn, 400 metr; avtomobilin odometri tərəfindən ölçülən məsafə).
+
+Yerdəyişmə (s): Cismin başlanğıc vəziyyəti ilə son vəziyyətini birləşdirən istiqamətlənmiş düz xətt parçasıdır. Vektorial kəmiyyətdir.
+(Məsələn: Evdən mağazaya gedəndə evlə mağaza arasındakı ən qısa düz məsafə - quş uçuşu məsafəsi, məsələn, 250 metr; xəritədə iki şəhər arasında çəkilmiş düz ox).
+
+19. Cazibə qüvvəsi və Kepler qanunlarının geofizikada tətbiqi
+
+Ümumdünya cazibə qanunu (F = G * m1 * m2 / r^2): Kainatdakı bütün cisimlər bir-birini kütlələrinin hasili ilə düz, aralarındakı məsafənin kvadratı ilə tərs mütənasib olan qüvvə ilə cəzb edir.
+(Məsələn: Yerin bizi yer səthində saxlaması və havaya uçmağa qoymaması; Ayın Yerin ətrafında fırlanması; dənizlərdə qabarma və çəkilmə hadisələri).
+
+Kepler qanunları: Planetlərin Günəş ətrafında elliptik orbitlər üzrə necə hərəkət etdiyini göstərən 3 fundamental qanundur.
+
+Geofizikada tətbiqi:
+Qravimetrik kəşfiyyat: Yer səthində sərbəstdüşmə təcilinin (g) qiyməti yerin daxilindəki süxurların sıxlığından asılı olaraq dəyişir. Əgər yerdə sıxlığı böyük olan filiz yataqları varsa, cazibə qüvvəsi normadan çox olur (müsbət anomaliya). Əgər yeraltında duz günbəzləri və ya boşluqlar varsa, sıxlıq az olduğu üçün g-nin qiyməti az olur (mənfi anomaliya). Qravimetr cihazı ilə bu kiçik fərqləri ölçərək yataqların yeri təyin olunur.
+

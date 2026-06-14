@@ -1,0 +1,64 @@
+Fizika;
+
+Bilet 18;
+
+23. Əyrixətli hərəkət. Tangensial və normal təcilin geofiziki mənası
+5. Mexaniki enerji. Potensial və kinetik enerjinin geoloji proseslərdə rolu
+16. İstilik tarazlığı və Yer qabığında temperatur paylanması
+15. Doymuş və doymamış buxarlar. Qaynama prosesinin geoloji tətbiqləri
+38. Süxurlarda molekulyar kinetik nəzəriyyənin əsas müddəaları
+
+Cavab;
+
+
+23. Əyrixətli hərəkət. Tangensial və normal təcil. Geofiziki məna
+
+Əyrixətli hərəkət: Trayektoriyası əyri xətdən ibarət olan hərəkətdir. Sürət daim trayektoriyaya toxunan istiqamətdə yönəlir.
+(Məsələn: Saat əqrəbinin uc nöqtəsinin hərəkəti; avtomobilin döngəni dönməsi).
+
+Tangensial təcil (a_tau): Sürətin modulunun (qiymətinin) zaman keçdikcə necə dəyişdiyini göstərir. Trayektoriyaya toxunan yönəlir.
+(Məsələn: Avtomobil döngəni dönərkən qazı basıb sürəti 40 km/s-dən 60 km/s-ə çatdırırsa, tangensial təcil yaranır).
+
+Normal təcil (a_n = v^2 / R): Sürətin istiqamətinin zaman keçdikcə dəyişməsini göstərir. Həmişə trayektoriyanın mərkəzinə yönəlir (mərkəzəyönəlmə təcili).
+(Məsələn: Avtomobil sabit 50 km/s sürətlə döngəni dönəndə sürətin qiyməti dəyişməsə də, istiqaməti dəyişdiyi üçün mərkəzəyönəlmə təcili yaranır).
+
+Geofiziki məna: Seysmik dalğalar yerin altında müxtəlif sıxlıqlı qatlardan keçərkən əyilir (refraksiya edir) və trayektoriyaları əyrixətli olur. Dalğanın yayılma istiqamətinin lay sərhədlərində dəyişməsini hesablamaq üçün normal təcil prinsiplərindən istifadə olunur.
+
+5. Mexaniki enerji. Potensial və kinetik enerji
+
+Kinetik enerji (Ek = m * v^2 / 2): Cismin hərəkəti sayəsində malik olduğu enerjidir. Sürət və kütlə artdıqca kinetik enerji də artır.
+(Məsələn: Uçan güllənin və ya böyük sürətlə gedən qatarın kinetik enerjisi çox böyükdür və qarşısına çıxan maneəni dağıda bilir; axan çay suyunun kinetik enerjisi).
+
+Potensial enerji (Ep = m * g * h): Cisimlərin qarşılıqlı vəziyyətindən (məsələn, yer səthindən olan hündürlüyündən) asılı olan enerjidir.
+(Məsələn: Damda dayanan kərpicin yerə nəzərən potensial enerjisi var, çünki düşəndə iş görə bilər; dartılmış yayın və ya ox atmaq üçün gərilmiş yayın potensial enerjisi var).
+
+16. İstilik tarazlığı. Temperatur anlayışı
+
+İstilik tarazlığı: Temperaturu fərqli olan cisimlər bir-birinə toxunduqda isti cisim soyuyur, soyuq cisim isə qızır. Temperaturları bərabərləşdikdən sonra istilik ötürülməsi dayanır və istilik tarazlığı yaranır.
+(Məsələn: İsti çayın içinə salınmış soyuq metal qaşığın qızması və çayın bir qədər soyuması; otağa qoyulan buzun əriyib otaq temperaturuna çatması).
+
+Temperatur: Cismi təşkil edən molekulların xaotik hərəkətinin orta kinetik enerjisinin (yəni molekulların hərəkət sürətinin) ölçüsüdür.
+(Məsələn: Cisim nə qədər istidirsə, onun molekulları bir o qədər sürətlə rəqs edir).
+
+Yer qabığında temperatur paylanması: Yerin dərinliyinə endikcə temperatur hər kilometrdə orta hesabla 30°C artır (geotermik qradiyent). Bu səbəbdən 3-4 km dərinlikdəki neft-qaz laylarında temperatur 100°C-dən çox olur.
+
+15. Doymuş və doymamış buxarlar. Qaynama
+
+Doymamış buxar: Hələ maksimum həddinə çatmamış, temperaturu dəyişmədən əlavə maye buxarlandıra bilən buxardır.
+(Məsələn: Açıq stəkanda qalan suyun buxarlanması. Hava doymamış buxarla dolu olduqda buxarlanma davam edir).
+
+Doymuş buxar: Öz mayesi ilə dinamik tarazlıqda olan buxardır. Yəni vahid zamanda mayedən çıxan molekulların sayı ilə mayeyə qayıdan (kondensasiya olan) molekulların sayı bərabərdir.
+(Məsələn: Ağzı bağlı qabda suyun səviyyəsi dəyişmir, çünki buxarlanma və kondensasiya eyni sürətlə gedir).
+
+Qaynama: Buxarlanma prosesinin yalnız mayenin səthindən deyil, həm də onun bütün daxilindən (qabarcıqlar şəklində) getməsidir. Maye o zaman qaynayır ki, onun daxilindəki doymuş buxarın təzyiqi çöldəki xarici təzyiqə bərabər olsun (P_doymuş >= P_xarici).
+(Məsələn: Dəniz səviyyəsində su 100°C-də qaynayır. Amma dağ başında təzyiq az olduğu üçün su daha aşağı temperaturda (məsələn, 90°C-də) qaynamağa başlayır).
+
+38. Süxurlarda molekulyar kinetik nəzəriyyənin əsas anlayışları
+
+Süxurların molekulyar quruluşu: Süxurlar bərk mineral karkasdan və onların arasındakı məsamələrdə yerləşən maye (su, neft) və ya qaz molekullarından ibarətdir.
+
+Diffuziya: Məsamələr daxilində molekullar konsentrasiya fərqi hesabına xaotik hərəkət edərək yayılır.
+(Məsələn: Neft-qaz yataqlarında qaz molekullarının milyon illər ərzində kiçik məsamələrdən süzülüb yuxarı laylara miqrasiya etməsi).
+
+Knudsen diffuziyası: Şist qazı yataqlarında məsamələrin ölçüsü çox kiçik (nanometr səviyyəsində) olduğu üçün qaz molekulları tez-tez məsamə divarlarına çırpılır. Bu halda diffuziya sürəti adi şəraitdən çox fərqli olur və qazın laydan quyuya süzülmə sürətini məhdudlaşdırır.
+

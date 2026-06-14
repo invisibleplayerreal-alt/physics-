@@ -1,0 +1,65 @@
+Fizika;
+
+Bilet 5;
+
+26. İdeal maye axınına impulsun saxlanma qanununun tətbiqi
+6. Harmonik rəqsi hərəkətin sürəti, təcili və enerjisi
+7. Arximed qanunununun geologiya və geofizika mühəndisliyində tətbiqini
+8. Mayelərin xassələri: səthi gərilmə və kapilyar hadisələrin neft-qaz geologiyasında rolu
+13. Termodinamikanın I qanunu
+
+Cavab;
+
+
+26. İdeal maye axınına impulsun saxlanma qanununun tətbiqi
+
+İdeal maye: Daxili sürtünməsi (özlülüyü) olmayan və sıxılmayan xəyali maye modelidir.
+
+Axının kəsilməzliyi (S1 * v1 = S2 * v2): Maye axan borunun en kəsik sahəsi (S) kiçildikdə, mayenin axın sürəti (v) mütənasib olaraq artır.
+(Məsələn: Bağ şlanqının ucunu barmaqla sıxıb sahəni azaltdıqda suyun daha sürətlə və uzağa fışqırması).
+
+İmpulsun saxlanması axında: Maye dar keçidlərdən sürətlə keçərkən onun hissəciklərinin impulsu artır. İmpulsun dəyişməsi laylarda təzyiq fərqlərinin yaranmasına səbəb olur. Neft və su məsaməli süxurların daxilindəki mikro-kanallardan keçərkən kəsilməzlik tənliyinə uyğun olaraq sürətlərini dəyişirlər.
+
+6. Harmonik rəqslər. Koordinat, sürət və təcil
+
+Harmonik rəqslər: Cismin koordinatının zamana görə sinus və ya kosinus qanunu ilə dəyişdiyi hərəkətdir: x(t) = A * cos(omega * t).
+(Məsələn: Divar saatının rəqqasının sağa-sola getməsi; gitara siminin titrəməsi; yaydan asılmış yükün yuxarı-aşağı rəqsi).
+
+Koordinat (x): Cismin tarazlıq vəziyyətindən (orta nöqtədən) uzaqlıq məsafəsidir.
+(Məsələn: Yellənçəyin tam ortadan hansı məsafəyə qədər uzaqlaşdığını ölçmək).
+
+Sürət (v): Koordinatın zamana görə birinci törəməsidir. Rəqs edən cismin hərəkət sürətini göstərir.
+(Məsələn: Yellənçək tam orta (tarazlıq) nöqtədən keçəndə sürəti ən maksimum olur, ən kənar nöqtələrdə isə sıfıra bərabərdir).
+
+Təcil (a): Sürətin zamana görə törəməsidir və cismin sürətinin nə qədər tez dəyişdiyini göstərir. Təcil həmişə tarazlıq nöqtəsinə doğru yönəlir.
+(Məsələn: Yellənçək ən kənar nöqtəyə çatanda dayanır və geriyə doğru ən böyük təcillə hərəkətə başlayır).
+
+7. Arximed qanunu və geologiya/geofizika mühəndisliyində tətbiqi
+
+Arximed qanunu (FA = rho * g * V): Mayeyə və ya qaza batırılmış cismə onun sıxışdırıb çıxardığı mayenin çəkisinə bərabər olan və şaquli yuxarı yönələn itələyici qüvvə təsir edir.
+(Məsələn: Suda ağır daşı qaldırmağın havaya nisbətən daha asan olması; dənizdə nəhəng gəmilərin batmadan üzməsi; içi heliumla dolu şarın göyə ucalması).
+
+Geofizikada tətbiqləri:
+1. İzostaziya (İzostatik tarazlıq): Yer qabığı özündən daha sıx və plastik olan üst mantiya üzərində Arximed qanununa uyğun olaraq üzür. Hündür dağların kütləsi çox olduğundan mantiyaya daha dərindən batır və orada "kök" əmələ gətirir.
+2. Petrofizika: Laboratoriyada süxur nümunələrinin (kernlərin) sıxlığını təyin etmək üçün onları əvvəlcə havada, sonra isə suda çəkirlər. Aralarındakı çəki fərqi (Arximed qüvvəsi) süxurun həcmini və sıxlığını hesablamağa imkan verir.
+
+8. Mayelərin xassələri: səthi gərilmə və kapilyar hadisələrin neft-qaz geologiyasında rolu
+
+Səthi gərilmə: Maye səthinin öz sahəsini minimuma endirməyə çalışması hadisəsidir. Səthdəki molekulların daxilə doğru çəkilməsi ilə yaranır.
+(Məsələn: Su damcısının kürə formasını alması; kiçik böcəklərin batmadan suyun üzərində qaça bilməsi; sabun köpüyünün dairəvi olması).
+
+Kapilyar hadisələr: Çox incə borularda (kapilyarlarda) mayelərin öz-özünə qalxması və ya enməsi hadisəsidir.
+(Məsələn: Kağız salfetin suyu sürətlə özünə çəkməsi; ağacın kökündən suyun gövdəyə və yarpaqlara qalxması).
+
+Neft-qaz geologiyasında rolu: Süxurların məsamələri mikroskopik ölçüdə olduğu üçün kapilyar boru rolunu oynayır. Səthi gərilmə və kapilyar qüvvələr neft və suyun layda süzülməsinə böyük təsir göstərir. Kapilyar təzyiq nefti məsamələrdə sıxıb saxlayır və onun quyuya axmasını çətinləşdirir. Neft hasilatını artırmaq üçün quyuya səthi gərilməni azaldan kimyəvi maddələr (PAV-lar) vurulur.
+
+13. Termodinamikanın I qanunu
+
+Termodinamikanın I qanunu (Q = Delta U + A): Sistemə verilən istilik miqdarı (Q) onun daxili enerjisinin dəyişməsinə (Delta U) və sistemin xarici qüvvələrə qarşı gördüyü işə (A) sərf olunur. Bu qanun enerjinin saxlanması qanununun istilik proseslərinə tətbiqidir.
+(Məsələn: Qazanın daxilindəki qazı qızdıranda qaz həm qızır (temperatutu artır, yəni daxili enerjisi Delta U artır), həm də genişlənərək qazanın qapağını yuxarı itələyir (iş görür, A)).
+
+Xüsusi proseslər:
+1. İzotermik (T = const): Delta U = 0 olur, yəni Q = A (verilən bütün istilik işə gedir).
+2. İzoxorik (V = const): A = 0 olur, yəni Q = Delta U (verilən bütün istilik daxili enerjinin artmasına gedir).
+3. Adiabatik (Q = 0): Delta U = -A (qaz kənardan istilik almadan iş görürsə, öz daxili enerjisini sərf edir və soyuyur).
+

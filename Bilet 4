@@ -1,0 +1,73 @@
+Fizika;
+
+Bilet 4;
+
+1. Maddi nöqtənin düzxətli bərabərsürətli və dəyişənsürətli hərəkəti
+3. İmpulsun və enerjinin saxlanma qanunlarının bəzi tətbiqləri
+31. Bərk cisimlərin deformasiya növləri. Mütləq və nisbi uzanma
+6. Harmonik rəqslər. Harmonik rəqs edən nöqtənin kordinatı, sürəti və təcili
+15. Doymuş və doymamış buxarlar. Qaynama
+
+Cavab;
+
+
+1. Mexaniki hərəkət. Maddi nöqtə, yol və yerdəyişmə
+
+Mexaniki hərəkət: Zaman keçdikcə bir cismin digər cisimlərə nəzərən yerini (vəziyyətini) dəyişməsidir. 
+(Məsələn: Yolla gedən avtomobilin yol kənarındakı ağaclara və ya binalara nəzərən yerini dəyişməsi; göydə uçan təyyarənin buludlara nəzərən hərəkəti).
+
+Maddi nöqtə: Verilmiş hərəkət şəraitində ölçüləri nəzərə alınmayan, lakin kütləsi olan cisimdir. 
+(Məsələn: Yerin Günəş ətrafında hərəkətini öyrənərkən Yer maddi nöqtə qəbul edilir, çünki aralarındakı məsafə Yerin öz ölçüsündən dəfələrlə böyükdür; Bakıdan Gəncəyə gedən qatar maddi nöqtədir).
+
+Yol (L): Cismin hərəkəti zamanı cızdığı xəttin (trayektoriyanın) uzunluğudur. Skalyar kəmiyyətdir (istiqaməti yoxdur, mənfi ola bilməz).
+(Məsələn: Evdən çıxıb mağazaya gedərkən keçdiyin bütün döngələrin və küçələrin cəmi uzunluğu, məsələn, 400 metr; avtomobilin odometri tərəfindən ölçülən məsafə).
+
+Yerdəyişmə (s): Cismin başlanğıc vəziyyəti ilə son vəziyyətini birləşdirən istiqamətlənmiş düz xətt parçasıdır. Vektorial kəmiyyətdir.
+(Məsələn: Evdən mağazaya gedəndə evlə mağaza arasındakı ən qısa düz məsafə - quş uçuşu məsafəsi, məsələn, 250 metr; xəritədə iki şəhər arasında çəkilmiş düz ox).
+
+3. İmpuls və enerjinin saxlanma qanunları
+
+İmpuls (p = m * v): Cismin kütləsi ilə sürətinin hasilinə bərabər olan vektorial kəmiyyətdir (hərəkət miqdarı).
+(Məsələn: Sürətlə gələn yüngül tennis topunu tutmaq asandır, amma eyni sürətlə gələn ağır daşı tutmaq çox çətindir, çünki daşın impulsu daha böyükdür).
+
+İmpulsun saxlanması qanunu: Sistemə kənar qüvvə təsir etmirsə, sistemin toqquşmadan əvvəlki tam impulsu toqquşmadan sonrakı tam impulsuna bərabər olur.
+(Məsələn: İki bilyard şarının toqquşub müxtəlif sürətlərlə dağılması; tüfəngdən atəş açarkən güllənin irəli uçması və tüfəngin geriyə təpməsi).
+
+Enerjinin saxlanması qanunu: Enerji yoxdan yaranmır və itmir, sadəcə bir formadan başqasına keçir.
+(Məsələn: Avtomobil tormoz verəndə onun kinetik (hərəkət) enerjisi sürtünmə hesabına təkərlərin və əyləcin istilik enerjisinə çevrilir; hündürlükdən tökülən suyun potensial enerjisi su elektrik stansiyasında elektrik enerjisinə çevrilir).
+
+31. Uzununa və sürtünmə deformasiyalarının süxurlarda yaranması
+
+Uzununa (normal) deformasiya: Cismin uzunluq boyunca sıxılması və ya dartılmasıdır. Nisbi uzanma: epsilon = Delta_l / l_0.
+(Məsələn: Tektonik plitələrin sıxması nəticəsində süxur qatının qısalması və qalınlaşması; rifting zonalarda yer qabığının dartılaraq uzanması).
+
+Sürüşmə (sürtünmə) deformasiyası: Cismin paralel təbəqələrinin bir-birinə nəzərən bucaq altında sürüşməsidir.
+(Məsələn: Kitabın üst qapağını irəli itələdikdə vərəqlərin bir-birinə nəzərən sürüşməsi).
+
+Süxurlarda yaranma: Plitələrin toqquşma sərhədlərində güclü sıxılma və uzununa deformasiya gedir. Transform yarıq sərhədlərində (məsələn, San-Andreas yarığında) isə yalnız sürüşmə deformasiyası üstünlük təşkil edir. Süxurlarda yığılan sürüşmə deformasiyası limiti keçəndə qırılma (zəlzələ) baş verir.
+
+6. Harmonik rəqslər. Koordinat, sürət və təcil
+
+Harmonik rəqslər: Cismin koordinatının zamana görə sinus və ya kosinus qanunu ilə dəyişdiyi hərəkətdir: x(t) = A * cos(omega * t).
+(Məsələn: Divar saatının rəqqasının sağa-sola getməsi; gitara siminin titrəməsi; yaydan asılmış yükün yuxarı-aşağı rəqsi).
+
+Koordinat (x): Cismin tarazlıq vəziyyətindən (orta nöqtədən) uzaqlıq məsafəsidir.
+(Məsələn: Yellənçəyin tam ortadan hansı məsafəyə qədər uzaqlaşdığını ölçmək).
+
+Sürət (v): Koordinatın zamana görə birinci törəməsidir. Rəqs edən cismin hərəkət sürətini göstərir.
+(Məsələn: Yellənçək tam orta (tarazlıq) nöqtədən keçəndə sürəti ən maksimum olur, ən kənar nöqtələrdə isə sıfıra bərabərdir).
+
+Təcil (a): Sürətin zamana görə törəməsidir və cismin sürətinin nə qədər tez dəyişdiyini göstərir. Təcil həmişə tarazlıq nöqtəsinə doğru yönəlir.
+(Məsələn: Yellənçək ən kənar nöqtəyə çatanda dayanır və geriyə doğru ən böyük təcillə hərəkətə başlayır).
+
+15. Doymuş və doymamış buxarlar. Qaynama
+
+Doymamış buxar: Hələ maksimum həddinə çatmamış, temperaturu dəyişmədən əlavə maye buxarlandıra bilən buxardır.
+(Məsələn: Açıq stəkanda qalan suyun buxarlanması. Hava doymamış buxarla dolu olduqda buxarlanma davam edir).
+
+Doymuş buxar: Öz mayesi ilə dinamik tarazlıqda olan buxardır. Yəni vahid zamanda mayedən çıxan molekulların sayı ilə mayeyə qayıdan (kondensasiya olan) molekulların sayı bərabərdir.
+(Məsələn: Ağzı bağlı qabda suyun səviyyəsi dəyişmir, çünki buxarlanma və kondensasiya eyni sürətlə gedir).
+
+Qaynama: Buxarlanma prosesinin yalnız mayenin səthindən deyil, həm də onun bütün daxilindən (qabarcıqlar şəklində) getməsidir. Maye o zaman qaynayır ki, onun daxilindəki doymuş buxarın təzyiqi çöldəki xarici təzyiqə bərabər olsun (P_doymuş >= P_xarici).
+(Məsələn: Dəniz səviyyəsində su 100°C-də qaynayır. Amma dağ başında təzyiq az olduğu üçün su daha aşağı temperaturda (məsələn, 90°C-də) qaynamağa başlayır).
+

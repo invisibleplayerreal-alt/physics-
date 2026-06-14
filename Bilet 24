@@ -1,0 +1,64 @@
+Fizika;
+
+Bilet 24;
+
+13. Termodinamikanın I qanununun geoloji proseslərdə tətbiqi
+2. Mexaniki iş və gücün mühəndislik tətbiqləri
+11. Molekulyar kinetik nəzəriyyənin əsas tənliyi və qaz layları
+16. İstilik tarazlığı və Yer qabığında temperatur paylanması
+1. Maddi nöqtənin düzxətli bərabərsürətli hərəkəti və geofiziki müşahidələrdə tətbiqi
+
+Cavab;
+
+
+13. Termodinamikanın I qanunu
+
+Termodinamikanın I qanunu (Q = Delta U + A): Sistemə verilən istilik miqdarı (Q) onun daxili enerjisinin dəyişməsinə (Delta U) və sistemin xarici qüvvələrə qarşı gördüyü işə (A) sərf olunur. Bu qanun enerjinin saxlanması qanununun istilik proseslərinə tətbiqidir.
+(Məsələn: Qazanın daxilindəki qazı qızdıranda qaz həm qızır (temperatutu artır, yəni daxili enerjisi Delta U artır), həm də genişlənərək qazanın qapağını yuxarı itələyir (iş görür, A)).
+
+Xüsusi proseslər:
+1. İzotermik (T = const): Delta U = 0 olur, yəni Q = A (verilən bütün istilik işə gedir).
+2. İzoxorik (V = const): A = 0 olur, yəni Q = Delta U (verilən bütün istilik daxili enerjinin artmasına gedir).
+3. Adiabatik (Q = 0): Delta U = -A (qaz kənardan istilik almadan iş görürsə, öz daxili enerjisini sərf edir və soyuyur).
+
+2. Mexaniki iş, güc və onların vahidləri
+
+İş (A = F * s): Qüvvə tətbiq edərək cismin yerini dəyişməkdir. Vahidi: Coul (C). 
+(Məsələn: Yerdəki ağır qutunu qaldırıb rəfə qoyanda qüvvə tətbiq edirsən və qutunun yerini dəyişirsən deyə iş görürsən; sönmüş avtomobili itələyib hərəkətə gətirəndə iş görürsən. Amma ağır bir divarı nə qədər itələsən də tərpənmirsə, iş sıfıra bərabərdir).
+
+Güc (N = A / t): İşin nə qədər tez (hansı sürətlə) görüldüyünü göstərir. Vahidi: Vatt (Vt). 
+(Məsələn: İki fərqli traktor eyni tarlanı şumlayır, amma bunu daha tez edən traktor daha güclüdür; pilləkənləri qaça-qaça çıxan insan, yavaş-yavaş çıxan insandan daha çox güc sərf edir).
+
+11. Molekulyar kinetik nəzəriyyənin əsasları və əsas müddəaları
+
+Molekulyar kinetik nəzəriyyənin (MKN) 3 əsas müddəası:
+1. Bütün maddələr atom və molekullardan təşkil olunmuşdur və aralarında boşluqlar var. (Məsələn: Suyu spirtlə qarışdıranda ümumi həcm kiçilir, çünki su molekulları spirt molekulları arasındakı boşluqlara girir).
+2. Bu zərrəciklər daim, nizamsız və xaotik istilik hərəkətindədir. (Məsələn: Otağın bir küncünə vurulan ətirin iyinin bütün otağa yayılması - diffuziya hadisəsi; suya tökülən mürəkkəbin öz-özünə yayılması).
+3. Zərrəciklər arasında eyni zamanda həm cazibə, həm də itələmə qüvvələri mövcuddur. (Məsələn: Polad teli dartıb qırmaq çətindir (cazibə), polad kubu sıxıb həcmini kiçiltmək də çətindir (itələmə)).
+
+MKN-nin əsas tənliyi (P = 1/3 * rho * v^2 = 2/3 * n * Ek): Qazın təzyiqinin onun molekullarının konsentrasiyasından (n) və bir molekulun orta hərəkət kinetik enerjisindən (Ek) necə asılı olduğunu göstərir. Təzyiq molekulların qabın divarlarına çırpılması nəticəsində yaranır.
+
+16. İstilik tarazlığı. Temperatur anlayışı
+
+İstilik tarazlığı: Temperaturu fərqli olan cisimlər bir-birinə toxunduqda isti cisim soyuyur, soyuq cisim isə qızır. Temperaturları bərabərləşdikdən sonra istilik ötürülməsi dayanır və istilik tarazlığı yaranır.
+(Məsələn: İsti çayın içinə salınmış soyuq metal qaşığın qızması və çayın bir qədər soyuması; otağa qoyulan buzun əriyib otaq temperaturuna çatması).
+
+Temperatur: Cismi təşkil edən molekulların xaotik hərəkətinin orta kinetik enerjisinin (yəni molekulların hərəkət sürətinin) ölçüsüdür.
+(Məsələn: Cisim nə qədər istidirsə, onun molekulları bir o qədər sürətlə rəqs edir).
+
+Yer qabığında temperatur paylanması: Yerin dərinliyinə endikcə temperatur hər kilometrdə orta hesabla 30°C artır (geotermik qradiyent). Bu səbəbdən 3-4 km dərinlikdəki neft-qaz laylarında temperatur 100°C-dən çox olur.
+
+1. Mexaniki hərəkət. Maddi nöqtə, yol və yerdəyişmə
+
+Mexaniki hərəkət: Zaman keçdikcə bir cismin digər cisimlərə nəzərən yerini (vəziyyətini) dəyişməsidir. 
+(Məsələn: Yolla gedən avtomobilin yol kənarındakı ağaclara və ya binalara nəzərən yerini dəyişməsi; göydə uçan təyyarənin buludlara nəzərən hərəkəti).
+
+Maddi nöqtə: Verilmiş hərəkət şəraitində ölçüləri nəzərə alınmayan, lakin kütləsi olan cisimdir. 
+(Məsələn: Yerin Günəş ətrafında hərəkətini öyrənərkən Yer maddi nöqtə qəbul edilir, çünki aralarındakı məsafə Yerin öz ölçüsündən dəfələrlə böyükdür; Bakıdan Gəncəyə gedən qatar maddi nöqtədir).
+
+Yol (L): Cismin hərəkəti zamanı cızdığı xəttin (trayektoriyanın) uzunluğudur. Skalyar kəmiyyətdir (istiqaməti yoxdur, mənfi ola bilməz).
+(Məsələn: Evdən çıxıb mağazaya gedərkən keçdiyin bütün döngələrin və küçələrin cəmi uzunluğu, məsələn, 400 metr; avtomobilin odometri tərəfindən ölçülən məsafə).
+
+Yerdəyişmə (s): Cismin başlanğıc vəziyyəti ilə son vəziyyətini birləşdirən istiqamətlənmiş düz xətt parçasıdır. Vektorial kəmiyyətdir.
+(Məsələn: Evdən mağazaya gedəndə evlə mağaza arasındakı ən qısa düz məsafə - quş uçuşu məsafəsi, məsələn, 250 metr; xəritədə iki şəhər arasında çəkilmiş düz ox).
+
